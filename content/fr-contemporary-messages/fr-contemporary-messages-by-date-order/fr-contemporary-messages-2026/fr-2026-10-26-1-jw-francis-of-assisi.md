@@ -26,4 +26,8 @@ Je vais maintenant me retirer, en remerciant, comme toujours, mon frère. Que Di
 Avec tout mon amour, je suis François. Que Dieu vous bénisse.
 <small>
 
-1. <large id="f1">En référence à un message reçu le [6 Juin 2022](fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2022/fr-2022-06-06-1-jw-st-francis-of-assisi/»).[↩](#a1)
+1. <large id="f1">En référence à un message reçu le [6 Juin 2022](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2022/fr-2022-06-06-1-jw-st-francis-of-assisi/).[↩](#a1)
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

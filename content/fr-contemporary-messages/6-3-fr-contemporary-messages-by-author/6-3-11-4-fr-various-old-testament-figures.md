@@ -13,6 +13,7 @@ weight:
 
 **Auteur** | **Titre du message** | **Date du message**  
 ---|---|---
+||<p align="center"><span style="color:red">**Aaron**</span></p> | |
 Aaron | [Les pouvoirs d'Aaron](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2007/fr-2007-9-12-1-fab-aaron/) | 12 Septembre 2007
 Aaron | [Les anges accompagnent tous ceux qui cherchent l'Amour de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2018/fr-2018-7-7-1-af-aaron/) | 7 Juillet 2018
 Aaron | [Soyez l'agent actif de Dieu pour le changement](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2019/fr-2019-7-9-3-af-aaron/) | 9 Juillet 2019
@@ -27,19 +28,21 @@ Aaron | [La clé de la guérison de l'humanité réside dans l'Amour divin, et n
 Aaron | [Le pouvoir du libre arbitre et l’éveil de l’âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-9-2-af-aaron/) | 9 Octobre 2026
 Jésus, Fleur de Lotus et Aaron | [Bénédictions d’amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/fr-2024-12-15-1-af-jesus-aaron-and-lotus-blossom/) | 15 Décembre 2024
 Abraham   | [Abraham a toujours été proche de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2003/fr-2003-4-24-2-fab-abraham/) | 24 Avril 2003
-Abraham   | [La profession d’Abraham](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2010/fr-2010-6-11-1-fab-abraham/) | 11 Juin 2010
-Abraham   | [Abraham et la Chaldée](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2011/fr-2011-2-19-1-fab-abraham/) | 19 Février 2011
+||<p align="center"><span style="color:red">**Daniel**</span></p> | |
 Daniel | [Le don de discernement](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-1969/fr-28-1969-10-3-anonymous-daniel/) | 3 Octobre 1969
 Daniel | [Expérience de Daniel avec l’Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2007/fr-2007-8-26-1-fab-daniel/) | 26 Août 2007
+Daniel | [Compliments sur la réunion ensemble pour la guérison](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/fr-2024-2-8-1-af-daniel/) | 8 Février 2024
 Daniel | [Rapport de progression](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-11-3-2-em-daniel/) | 3 Novembre 2025 
 Daniel | [Nous travaillons ensemble](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-15-2-em-daniel/) | 15 Juin 2026
 Daniel | [Dieu vous utilise au sein de ces cercles](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-22-2-em-daniel/) | 22 Juin 2026
 Daniel  | [Ne compliquez pas la simplicité de l’Amour et de la Vérité de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-13-1-af-daniel/) | 13 Octobre 2026 
+||<p align="center"><span style="color:red">**David**</span></p> | |
 David | [Le roi David et la guerre](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2003/fr-2003-2-8-1-fab-king-david/) | 8 Février 2003
 David | [Participez au moins par Vos prières](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2003/fr-2003-3-20-1-pjr-king-david/) | 20 Mars 2003
 David | [David, roi des Juifs](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2017/fr-2017-11-18-2-af-king-david/) | 18 Novembre 2017
 David | [Message de David de la Bible](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-2-22-1-af-david/) | 22 Février 2026
 David | [Auteurs-compositeurs gardez un chant dans votre cœur](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-25-2-jw-david/) | 25 Octobre 2026
+||<p align="center"><span style="color:red">**Élie**</span></p> | |
 Élie | [La véritable âme sœur de Jésus](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2008/fr-2008-2-11-1-na-elijah/) | 11 Février 2008
 Élie | [C'est votre destin de mettre vos dons en avant pour l'humanité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2019/fr-2019-2-21-1-af-elijah/) | 21 Février 2019
 Élie | [Vous êtes appelés à vous réveiller](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2019/fr-2019-5-5-1-af-elijah/) | 5 Mai 2019
@@ -55,10 +58,7 @@ David | [Auteurs-compositeurs gardez un chant dans votre cœur](/fr-contemporary
 Élie | [Le moment viendra où la Volonté de Dieu s’accomplira](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-5-2-af-elijah/) | 5 Juin 2026 
 Élie | [Soyez flexibles et fidèles alors que le changement nécessaire survient dans le monde](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-8-1-af-elijah/) | 8 Juin 2026 
 Élie & Isaïe | [Les âmes que vous attirerez pour travailler ensemble](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2017/fr-2017-12-16-1-af-elijah-isaiah/) | 16 Décembre 2017
-Ezéchiel | [Heureux ceux qui sont prêts à aimer](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2014/fr-2014-5-20-1-af-ezekiel/) | 20 Mai 2014
-Ézéchiel | [Dieu rassemble des lumières du monde entier](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2021/fr-2021-3-16-1-af-ezekiel/) | 16 Mars 2021
-Ezéchiel | [Répandez la vérité de l'Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/fr-2024-4-21-1-af-ezekiel/) | 21 Avril 2024
-Hakan | [Le maître d’œuvre Égyptien confirme le message de Moïse](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2007/fr-2007-10-6-1-fab-hakan/) | 6 Octobre 2007
+||<p align="center"><span style="color:red">**Isaïe**</span></p> | |
 Isaïe | [Priez avec ferveur, priez souvent, priez sans cesse, à chaque souffle](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2013/fr-2013-9-16-3-af-isaiah/) | 16 Septembre 2013
 Isaïe | [Vous aurez besoin les uns des autres dans les temps à venir](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2014/fr-2014-5-19-3-af-isaiah/) | 19 Mai 2014
 Isaïe | [Dieu apportera une nouvelle lumière dans ce monde](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2017/fr-2017-12-1-2-af-isaiah/) | 1 Décembre 2017
@@ -81,6 +81,25 @@ Isaïe, Jésus, Moïse | [Le monde change](/fr-contemporary-messages/fr-contempo
 Isaïe | [Dieu vous offre une vie nouvelle dans Son Amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-1-13-2-af-isaïe/) | 13 Janvier 2026 
 Isaïe | [Assainir l’environnement sur le plan spirituel](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-2-23-2-em-isaiah/) | 23 Février 2026
 Isaïe | [Chacun doit trouver son chemin vers une relation avec Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-4-12-1-af-isaiah/) |12 Avril 2026
+||<p align="center"><span style="color:red">**Joseph (AT)**</span></p> | |
+Joseph (AT) | [Joseph de l’Ancien Testament](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-10-30-1-fab-joseph-ot/) | 30 Octobre 2002
+Joseph (AT) | [Le seul Vrai Dieu des Juifs](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-10-31-1-fab-joseph-ot/) | 31 Octobre 2002
+Joseph (AT) | [Joseph en Égypte](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-11-1-1-fab-joseph-ot/) | 1 Novembre 2002
+Joseph (AT) | [Appétits physiques](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-11-12-1-fab-joseph-ot/) | 12 Novembre 2002
+Joseph (AT) | [Joseph explique qu’il s’agit d’un travail important](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-11-26-1-fab-joseph-ot/) | 26 Novembre 2002
+Joseph (AT) | [Expériences d’esprits Juifs et discussion sur l’anxiété](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-5-1-fab-joseph-ot/) | 5 Décembre 2002
+Joseph (AT) | [Le génie musical et créatif en relation avec le monde des esprits](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-17-1-fab-joseph-ot/) | 17 Décembre 2002
+Joseph (AT) | [William Shakespeare dans le monde des esprits](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-27-1-fab-joseph-ot/) | 27 Décembre 2002
+Joseph (AT) | [Victor Hugo dans le monde des esprits](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-28-1-fab-joseph-ot/) | 28 Décembre 2002
+Joseph (AT) | [Saint François dans le monde des esprits](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-29-1-fab-joseph-ot/) | 29 Décembre 2002
+||<p align="center"><span style="color:red">**Autres figures**</span></p> | |
+Abraham   | [La profession d’Abraham](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2010/fr-2010-6-11-1-fab-abraham/) | 11 Juin 2010
+Abraham   | [Abraham et la Chaldée](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2011/fr-2011-2-19-1-fab-abraham/) | 19 Février 2011
+Ezéchiel | [Heureux ceux qui sont prêts à aimer](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2014/fr-2014-5-20-1-af-ezekiel/) | 20 Mai 2014
+Ézéchiel | [Dieu rassemble des lumières du monde entier](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2021/fr-2021-3-16-1-af-ezekiel/) | 16 Mars 2021
+Ezéchiel | [Répandez la vérité de l'Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/fr-2024-4-21-1-af-ezekiel/) | 21 Avril 2024
+Goliath et Goldie | [La valeur d’une personne réside dans son âme, et non dans son corps ; Goliath décrit son parcours et Goldie vient confirmer ses propos](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-10-1-af-goliath-goldie/) | 10 Novembre 2026
+Hakan | [Le maître d’œuvre Égyptien confirme le message de Moïse](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2007/fr-2007-10-6-1-fab-hakan/) | 6 Octobre 2007
 Jacob | [La foi de Jacob en Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2003/fr-2003-2-4-1-fab-jacob/) | 4 Février 2003
 Jacob | [Sur la Foi](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2020/fr-2020-5-6-1-hm-jacob/) | 6 Mai 2020
 Jacob | [L'Onction de votre âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-9-19-1-af-jacob/) | 19 Septembre 2025
@@ -92,17 +111,6 @@ Jérémie et Salomon | [L'amour suscite des changements](/fr-contemporary-messag
 Jérémie, Salomon, Jésus et autres | [Le Portail](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2004/fr-2004-8-10-1-cc-jeremiah-soloman-jesus-others/) | 10 Août 2004
 Jochebed, la mère de Moïse | [Expérience de la mère de Moïse](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2009/fr-2009-5-23-1-fab-jochebed-moses-mother/) | 23 Mai 2009
 Jochebed, la mère de Moïse | [Expérience de la mère de Moïse – 2](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2009/fr-2009-7-6-1-fab-jochebed-moses-mother/) | 6 Juillet 2009
-Joseph (AT) | [Joseph de l’Ancien Testament](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-10-30-1-fab-joseph-ot/) | 30 Octobre 2002
-Joseph (AT) | [Le seul Vrai Dieu des Juifs](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-10-31-1-fab-joseph-ot/) | 31 Octobre 2002
-Joseph (AT) | [Joseph en Égypte](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-11-1-1-fab-joseph-ot/) | 1 Novembre 2002
-Joseph (AT) | [Appétits physiques](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-11-12-1-fab-joseph-ot/) | 12 Novembre 2002
-Joseph (AT) | [Joseph explique qu’il s’agit d’un travail important](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-11-26-1-fab-joseph-ot/) | 26 Novembre 2002
-Joseph (AT) | [Expériences d’esprits Juifs et discussion sur l’anxiété](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-5-1-fab-joseph-ot/) | 5 Décembre 2002
-Joseph (AT) | [Le génie musical et créatif en relation avec le monde des esprits](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-17-1-fab-joseph-ot/) | 17 Décembre 2002
-Joseph (AT) | [William Shakespeare dans le monde des esprits](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-27-1-fab-joseph-ot/) | 27 Décembre 2002
-Joseph (AT) | [Victor Hugo dans le monde des esprits](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-28-1-fab-joseph-ot/) | 28 Décembre 2002
-Joseph (AT) | [Saint François dans le monde des esprits](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-12-29-1-fab-joseph-ot/) | 29 Décembre 2002
-Joseph | [Guérison et santé en relation avec les demandes adressées à Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-1-23-5-em-joseph/) | 23 Janvier 2025
 Josué | [Réduire les différences avec amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2017/fr-2017-9-30-2-af-joshua/) | 30 Septembre 2017
 Judah Maccabee | [La sanction de la violence physique](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2010/fr-2010-6-18-1-fab-judah-maccabee/) | 18 Juin 2010
 Michée | [Les encouragements d'un prophète biblique](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2008/fr-2008-9-25-1-fab-micah/) | 25 Septembre 2008

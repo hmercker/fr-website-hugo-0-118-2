@@ -30,3 +30,7 @@ Cela commence, mes bien-aimés. Les changements arrivent. Certes, ils sont subti
 Mes bien-aimés, je vous demande beaucoup. Dieu vous demande beaucoup, mais il y a tant à faire, mes bien-aimés, tant à faire. Cela doit s’accomplir afin de libérer l’humanité des chaînes qu’elle s’est elle-même imposées par ses actes et ses ténèbres. Puissions-nous œuvrer ensemble, mes bien-aimés, véritablement ensemble, pour être ces instruments du changement. Vous recevrez toutes les bénédictions, le soutien, la protection et les conseils nécessaires à l’accomplissement de cette tâche, pour peu que vous soyez sincères, dévoués et ouverts aux guidances qui vous seront offertes. Je suis ici pour vous soutenir, mes bien-aimés. Beaucoup sont présents pour vous soutenir. Vous serez soutenus, guidés et bénis alors que les bénédictions de l’Amour du Père se déversent dans votre âme en ce moment. Puissiez-vous vous ouvrir pleinement à ce don, car c’est ce qui nourrira votre rôle d’instrument et, par là même, alimentera les changements dans le monde.
 
 Que Dieu vous bénisse, mes bien-aimés. Je suis votre frère et votre ami. Je suis Maître du Royaume Céleste. Je suis Jésus et je vous aime. Que Dieu vous bénisse, âmes bien-aimées.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

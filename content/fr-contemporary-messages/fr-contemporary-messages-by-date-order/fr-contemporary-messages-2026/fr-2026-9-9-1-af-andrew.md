@@ -18,3 +18,7 @@ Car c’est dans le service — accompli avec humilité et grâce, sans aucune p
 Quelle lumière pourrait être diffusée dans un monde qui en a tant besoin, un monde qui a soif des Eaux Vives, un monde qui a faim de vérité ? Mes amis bien-aimés, aujourd’hui est une occasion de servir. Je vous invite à concevoir les choses ainsi, à éprouver de la gratitude et à vous réjouir des possibilités qui s’offrent à vous, au sein de ce flux d’amour, de rires et de joie. Cette journée est un cadeau, et nous serons tout près de vous. Mes amis, attendez-vous à l’inattendu et ressentez l’enthousiasme face à ce que cette journée pourrait vous réserver.
 
 Mes amis bien-aimés, je suis André et je serai avec vous, tout comme beaucoup d’autres le seront. Que Dieu vous bénisse, âmes bien-aimées.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

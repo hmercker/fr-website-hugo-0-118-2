@@ -22,3 +22,7 @@ Célébrez cela, âmes bien-aimées. Célébrez votre cheminement et les transfo
 À mesure que vous poursuivez votre cheminement, sachez qu'à chaque afflux de Son Amour reçu par votre âme, vous vous rapprochez d'une compréhension élargie de qui est Dieu, selon votre propre perspective unique. Cet Amour trouvera alors une forme d'expression créatrice à travers vous, car il fait partie intégrante de votre être. À mesure que cela grandit, vous incarnez de plus en plus pleinement votre véritable nature : une âme, une âme divine en harmonie et en accord avec Dieu, un instrument à l'unisson avec son Créateur. Cet Amour peut rayonner à travers vous, permettant au monde de tourner dans l'amour.
 
 Amis, soyez à l'écoute de votre âme, de ses aspirations et de son désir de développer sa capacité à être un instrument d'amour. En purifiant ce qui n'est pas en harmonie, vous vous percevrez comme un instrument marchant dans la grâce de Dieu, car l'Amour divin est votre essence même. Que chacun de vous soit profondément béni en ce moment de communion avec Dieu, alors que vous recevez cet Amour, l'Amour divin. Je suis Keea Atta Kem. Que Dieu vous bénisse tous. Que Dieu te bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

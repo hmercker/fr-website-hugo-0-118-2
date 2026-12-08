@@ -18,3 +18,7 @@ Vous vous réunissez dans ce magnifique cercle, élevés au-dessus du plan terre
 Ainsi, nous saluons le temps que vous passez ensemble à explorer la progression de vos âmes et à avancer en tant que communauté. Lorsque vous demandez de l'aide, elle vous est accordée. Laissez donc vos cœurs s'ouvrir les uns aux autres, afin que Dieu bénisse chaque âme et que nous soyons unis dans Son Amour. Que les bénédictions de l'Amour de Dieu reposent sur chacun de vous, et que la joie de votre communion et de votre communauté imprègne l'atmosphère tout au long de ces précieux moments partagés. Avec tout mon amour et mes bénédictions, je serai là pour vous, ainsi que pour beaucoup, beaucoup d'autres. Je suis votre frère et votre ami, pour l'éternité.
 
 Je suis Judas, autrefois de Kerioth, désormais votre frère céleste. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

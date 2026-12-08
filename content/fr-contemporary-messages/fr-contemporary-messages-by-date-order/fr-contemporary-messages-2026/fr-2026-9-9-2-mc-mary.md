@@ -18,3 +18,7 @@ Lorsque votre esprit est empli de paix, rien ne peut agiter vos eaux au point de
 Laissez votre vie être guidée ainsi. Car, en agissant de la sorte, vous trouverez la paix en vous. Mon amour vous accompagne. Ma présence marche à vos côtés. Vous êtes des porteurs de lumière en mission ; vous partez, vous mettez les voiles vers la lumière, en tant qu’instruments de l’amour de Dieu.
 
 Je suis Marie. Je vous bénis chacun d’entre vous en vous accordant la force de la paix, un cœur doux et ouvert, ainsi qu’un esprit en harmonie avec votre cœur et votre âme. Que Dieu vous bénisse tous en ces jours à venir. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

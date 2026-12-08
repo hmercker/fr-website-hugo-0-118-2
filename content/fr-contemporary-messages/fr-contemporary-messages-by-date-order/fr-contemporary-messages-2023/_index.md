@@ -353,7 +353,7 @@ Jeanne d'Arc | [Comme Dieu le veut, ainsi cela sera](/fr-contemporary-messages/f
 George Stokes | [Nous croyons en vous](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2023/fr-2023-12-29-1-em-george-stokes/) | 29 Décembre 2023
 Marie | [Bénédiction de José en République Dominicaine](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2023/fr-2023-12-30-1-af-mary/) | 30 Décembre 2023
 Jean le Bien Aimé | [Il se présente à Jose Miguel Sanchez comme son guide](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2023/fr-2023-12-30-2-af-john-the-beloved/) | 30 Décembre 2023
-Jean le Bien-Aimé et Jésus | [Nombreuses âmes se réunissetnt pour recevoir les bénédictions de Dieu et de Jésus](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2023/fr-2023-12-31-1-em-john-the-beloved-jesus/) | 31 Décembre 2023
+Jean le Bien-Aimé et Jésus | [Nombreuses âmes se réunissent pour recevoir les bénédictions de Dieu et de Jésus](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2023/fr-2023-12-31-1-em-john-the-beloved-jesus/) | 31 Décembre 2023
 
 
 ### [**Lien vers les messages des années 2024**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/)

@@ -1,0 +1,34 @@
+---
+title: "Le sentiment d’amour"
+menu_title: ""
+description: "Le sentiment d’amour"
+date: 2026-12-08 06:00:01+00:01
+draft: False
+hidden: True
+weight:
+---
+### Le sentiment d’amour
+
+Keea Atta Kem - reçu par Maureen Cardoso le 1<sup>er</sup> Novembre 2026, Beams of Light, Abbotsford, C.-B., Canada.
+
+Que Dieu vous bénisse. Je suis Keea Atta Kem et, comme toujours, je suis heureuse de me joindre à vous alors que vous ouvrez vos âmes à ce grand afflux de l’Amour Divin de Dieu, en recevant ces gouttes, en progressant sur votre chemin, en vous éveillant.
+
+Ce que j’aimerais aborder aujourd’hui, c’est le sentiment de l’amour. Comment décririez-vous le sentiment de l’amour ? Pour chacun, il s’agit d’une expérience unique. Pouvez-vous mettre des mots dessus ? Quelque chose qui décrive véritablement l’amour naturel, l’Amour divin. Il ne s’agit pas ici de vous demander de faire une distinction entre les deux, mais plutôt de vous interroger sur la façon dont vous ressentez l’amour. Comment le décririez-vous ? Comment circule-t-il dans votre corps ? Comment apporte-t-il, peut-être, la paix ou la joie à votre esprit ? Faites-vous l’expérience de votre âme lorsque vous ressentez véritablement l’amour ?
+
+Si je pose cette question, c’est parce qu’il est primordial d’être capable de reconnaître ses propres sentiments. Aspirer constamment à ressentir l’amour est une chose, mais une étape essentielle consiste à reconnaître les sentiments qui entravent cette sensation : la colère, la jalousie, l’esprit de compétition, les comportements de contrôle ou de manipulation. Lorsque vous avez la capacité d’être honnête et sincère envers vous-même, et de reconnaître en vous ces zones qui ne correspondent pas à l’amour, vous vous engagez profondément sur votre chemin de guérison. Car ce sont précisément ces sentiments et ces émotions — ceux que vous résistez à reconnaître — qui empêchent de vivre pleinement l’amour, ce sentiment continu vers lequel vous aspirez tous.
+
+Cela exige que vous ouvriez votre regard intérieur et que vous soyez honnête envers ces parts de vous-même. Lorsque vous en êtes capable, faites remonter ces facettes de votre être à la surface et offrez-leur le souffle qu’elles méritent ; permettez l’expression de la blessure dont elles sont issues — la déception, l’abandon, la peur — qui maintient ces parts de vous-même là où elles sont. Lorsque vous faites remonter ces éléments à la surface, que vous cessez de détourner le regard par jugement et que vous leur offrez, au contraire, un espace d’amour et de réconfort issu de votre âme, alors vous y parviendrez. Demandez à Dieu de vous aider à surmonter ces aspects humains, fruits de votre conditionnement, qui ne sont pas en harmonie avec Sa création ; sollicitez Son toucher guérisseur pour ces parts de vous-mêmes, afin qu’elles soient purifiées, libérées, transmutées, et qu’elles puissent recevoir le pardon. Alors, âmes bien-aimées, vous aurez une plus grande capacité à ressentir et à incarner cet amour que vous aspirez tant à être.
+
+Dans votre monde, la vulnérabilité est perçue comme une faiblesse. Verser une larme et permettre à l’essence véritable de votre être d’exprimer la vulnérabilité de sa souffrance peut être considéré, dans votre monde, comme un signe de faiblesse. Mais ne serait-il pas plus juste de dire que l’amour exige — et peut s’exprimer par — une douceur empreinte de tendresse, d’ouverture, de chaleur et d’acceptation ? Pour que vos blessures et vos souffrances puissent être purifiées et transformées, vous devez être capables de ressentir ce que vous vivez à cet instant précis. Que vous considériez certaines de vos parts comme dépourvues d’amour et d’autres comme aimantes, l’amour, lui, traite tout avec une égale bienveillance. Si vous parvenez à faire preuve d’ouverture, de douceur et d’accueil envers ces zones en vous qui sont, en réalité, nées de la peur, vous constaterez que votre cheminement progresse vers une expérience plus vaste de l’amour, permettant une manifestation plus profonde de ce que vous appelez *« amour »*.
+
+Chers amis, nous — vos amis les anges — espérons que vous accepterez de faire preuve d’amour envers vous-mêmes, jusque dans ces recoins que vous tentez de dissimuler, tout en cherchant à comprendre, par la logique, pourquoi ces parts de vous existent. Nous espérons que vous cesserez d’utiliser votre logique pour justifier ces aspects de votre être — ces parts qui manifestent de l’arrogance ou qui refusent de changer. Si vous parvenez à apporter de l’amour dans ces espaces, vous constaterez que votre cheminement progresse avec force et constance, car vous acceptez d’être honnête envers vous-même ; vous consentez à vous défaire de certaines parts de vous que vous portez en vous, mais que vous craignez peut-être de regarder en face. C’est grâce au courage qui réside dans votre âme — grâce à sa force — que ces aspects de votre être remonteront à la surface pour être mis en pleine lumière ; car votre âme aspire à évoluer, et elle sait que ces parts de vous font obstacle. Elles sont comme des rochers dans le fleuve de l’amour.
+
+Tandis que l’Amour Divin en adoucit les contours, il vous appartient de jouer votre rôle en acceptant de voir ce que vous avez créé pour obtenir l’acceptation ou la reconnaissance du monde. Âmes bien-aimées, l’essentiel est que vous vous reconnaissiez vous-mêmes, dans votre totalité et dans toutes vos facettes, car vous êtes une création infiniment belle. Dieu ne commet pas d’erreurs. Dieu ne crée rien qui soit une erreur. Permettez à ces « erreurs » inhérentes à votre condition humaine d’être transformées, alors que vous poursuivez votre cheminement vers la divinité. Ainsi, vous n’aurez plus besoin de la reconnaissance ou de l’acceptation d’autrui, car vous saurez, au plus profond de vous-même, qui vous êtes réellement.
+
+L’amour n’est pas dans le besoin. L’amour possède la capacité de donner sans fin, de percevoir avec pureté, d’écouter avec ouverture et de s’exprimer avec tout son cœur. Prenez un moment avec vous-mêmes et réfléchissez. Qu’est-ce que l’amour ? Dans quelle mesure connaissez-vous réellement l’amour qui réside en votre âme ? Le concept de l’amour. La réalité de l’amour. Qu’est-ce que l’amour, êtres chers ? Qu’est-ce que l’amour ?
+
+Je suis Keea Atta Kem, et j’espère avoir pu vous offrir l’occasion de discerner, au fond de vous, les enseignements que j’ai partagés. Que chacun d’entre vous soit profondément béni sur son chemin d’éveil, alors que l’Amour de Dieu continue de se déverser en vous, chaque fois que vous acceptez et accueillez Sa bénédiction. Que Dieu vous bénisse tous. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

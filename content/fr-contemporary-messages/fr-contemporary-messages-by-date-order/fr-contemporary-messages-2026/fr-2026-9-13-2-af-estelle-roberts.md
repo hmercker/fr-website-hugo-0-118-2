@@ -20,3 +20,7 @@ La bénédiction de l’Amour divin de Dieu recèle tant de richesses : elle app
 Ce don vous est offert, magnifiques âmes, et il ne tient qu’à vous de le recevoir. Demandez-le, aspirez-y, accueillez-le, et il sera à vous, âmes bien-aimées. À vous pour toujours. Que Dieu vous bénisse. Je suis Estelle Roberts, et je viens, moi aussi, prier avec vous.
 
 Vous êtes si nombreux ici. Des milliers de personnes sont présentes, et beaucoup ont vu le Maître venir et prendre la parole. Cela a touché leurs cœurs, et ils commencent à prêter une attention plus soutenue à ce qui est dit. Vous représentez la pointe de cet iceberg, les prémices de ce rassemblement ; et, en vérité, la puissance de ce rassemblement portera ses fruits pendant de nombreuses années, ici, dans notre humble petite église. Que Dieu vous bénisse tous et vous garde dans Son amour. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

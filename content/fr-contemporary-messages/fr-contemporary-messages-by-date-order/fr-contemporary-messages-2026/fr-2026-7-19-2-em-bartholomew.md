@@ -19,7 +19,6 @@ Ouvrez-vous grand, chers enfants, plus grand que jamais auparavant. Désirez, as
 
 Que Dieu vous bénisse. Je suis Barthélemy, et je m’abreuve de l’Amour du Père avec vous.
 
-
 ### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
 
 ### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

@@ -9,7 +9,7 @@ weight:
 ---
 ### Ne compliquez pas la simplicité de l’Amour et de la Vérité de Dieu
 
-Daniel - reçu par Albert Fike le 13 Octobre 2026, Cercle de Lumière en ligne, Sechelt, Colombie-Britannique, Canada.
+Daniel<sup id="a1">[1](#f1)</sup> - reçu par Albert Fike le 13 Octobre 2026, Cercle de Lumière en ligne, Sechelt, Colombie-Britannique, Canada.
 
 Bénédictions à vous, mes chers amis. Je suis Daniel ; je ne me suis pas souvent exprimé par l’intermédiaire de cet instrument, mais je continue à œuvrer auprès de vous tous. Nombre d’entre nous demeurent en arrière-plan et prennent rarement la parole, mais nous sommes présents à vos côtés. Nous vous apportons notre aide, nous prions avec vous et nous vous prodiguons nos soins. Nous espérons que vous ne dresserez pas d’obstacles à notre action, et que vos pensées resteront empreintes des intentions les plus pures et les plus élevées. Vous continuez à prier pour recevoir ce don que Dieu nous a offert à tous : Son Essence, qui s’écoule par le biais du Saint-Esprit vers chacun d’entre vous.
 
@@ -26,3 +26,19 @@ Chacun d’entre vous parcourt ce chemin depuis quelque temps déjà. Nul parmi 
 Dissipez les ténèbres. Marchez dans la lumière et soyez, en toute vérité, les serviteurs de Dieu. Ainsi, vous connaîtrez une vie des plus épanouissantes. Vous vivrez des expériences merveilleuses. Vous vous inscrirez dans le flux de la volonté et du dessein de Dieu. Jour après jour, vous découvrirez Son amour avec une intensité toujours plus grande. Que pourriez-vous désirer de plus ? Vous avez pu constater que la voie matérielle ne procure aucun épanouissement et que ceux qui la suivent sont profondément malheureux. Mes amis, apportez la joie, apportez la lumière, apportez la vérité et apportez l’amour. C’est ce que nous vous demandons, chers amis.
 
 Je suis Daniel. Je vous remercie de m’avoir écouté aujourd’hui. Je sais que ces paroles ont déjà été prononcées par beaucoup, mais elles méritent d’être répétées, alors que vous êtes en quête de ce grand don qu’est l’Amour. Que Dieu vous bénisse. Mon amour vous accompagne, belles âmes en quête au sein de la lumière. Que Dieu vous bénisse.
+<small>
+
+1. <large id="f1"> Les différents messages communiqués par Daniel sont listés ci-dessous :[↩](#a1)
+
+**Auteur** | **Titre du message** | **Date du message**  
+---|---|---
+Daniel | [Le don de discernement](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-1969/fr-28-1969-10-3-anonymous-daniel/) | 3 Octobre 1969
+Daniel | [Expérience de Daniel avec l’Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2007/fr-2007-8-26-1-fab-daniel/) | 26 Août 2007
+Daniel | [Compliments sur la réunion ensemble pour la guérison](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/fr-2024-2-8-1-af-daniel/) | 8 Février 2024
+Daniel | [Rapport de progression](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-11-3-2-em-daniel/) | 3 Novembre 2025 
+Daniel | [Nous travaillons ensemble](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-15-2-em-daniel/) | 15 Juin 2026
+Daniel | [Dieu vous utilise au sein de ces cercles](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-22-2-em-daniel/) | 22 Juin 2026
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

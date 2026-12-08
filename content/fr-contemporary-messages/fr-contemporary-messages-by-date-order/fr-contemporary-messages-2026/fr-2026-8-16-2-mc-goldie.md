@@ -22,3 +22,7 @@ C'est ainsi que vous voyez votre nature évoluer. Dans cette progression, vous v
 Cet amour et cette joie sont vivants en vous et animent votre expérience de la vie. Accueillez ces bénédictions dans votre vécu. Observez-les imprégner votre existence sans chercher à les contrôler depuis votre conscience matérielle ; permettez simplement au don de la vie, au don de l'amour et au don de la joie de vivre et d'exister en vous et à travers vous. Puissiez-vous être profondément bénis alors que vous poursuivez votre joyeux chemin d'union avec Dieu. Je suis Goldie, et il est rare que je me présente ainsi. Pourtant, c'est pour moi une joie de pouvoir partager sagesse et éclairages avec chacun d'entre vous tout au long de votre parcours.
 
 Que l'amour soit sans limites. Puissiez-vous le recevoir avec ouverture et le donner tout aussi librement. Que Dieu vous bénisse tous. Que Dieu vous bénisse. Je suis Goldie et je vous inonde d'une pluie de joie, chacun d'entre vous. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

@@ -28,3 +28,7 @@ Nous poursuivons notre cheminement, pas à pas. Nous avançons, petit à petit, 
 Nous continuons à œuvrer ensemble, mes amis. Je ne dis pas cela pour vous juger, mais simplement pour souligner les défis auxquels vous faites face et ce qui subsiste en vous — non pas nécessairement dans votre âme, mais dans votre mental matériel — et qui entrave l'accomplissement de nos efforts. Continuez à vous observer afin de comprendre la nature de ces obstacles, car ils sont propres à chaque individu ; efforcez-vous de les surmonter. Il faut vos efforts, votre dévouement, vos prières et votre discipline pour dépasser ces choses — ces habitudes profondément ancrées qui ne favorisent pas la réalisation des objectifs que nous partageons.
 
 Puissiez-vous être bénis par un puissant afflux de ce don immense qu'est l'Amour de Dieu. Que, grâce à lui, des révélations — lumière, joie et libération des entraves du mental — se déversent dans votre conscience, afin que tout puisse s'exprimer dans la pureté, l'émerveillement et la beauté. Que Dieu vous bénisse, mes amis. Je suis Orion. Je vous aime tendrement et mon dévouement envers vous est total et éternel. Que Dieu vous bénisse tous, magnifiques amis de la Terre. Que Dieu vous bénisse tous dans l'amour.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

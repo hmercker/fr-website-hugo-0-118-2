@@ -24,3 +24,7 @@ C'est là que vous pouvez apporter votre aide. Vous pouvez éclairer vos frères
 L'éternité de la croissance, de l'éveil et de la transformation : tout cela découle de l'Amour de Dieu. Puissiez-vous connaître cette joie profonde. Puissiez-vous connaître cet accomplissement qui efface le vide. Puissiez-vous connaître la Vérité et vivre selon elle, afin d'être libres, mes amis — vraiment libres, mes amis bien-aimés. Vous continuez à cheminer vers une lumière plus grande, à apprendre à connaître le Créateur de tout l'univers et à comprendre votre rôle au sein de cet univers. Tout cela découle de ce don d'Amour. Il vous éveille, puis il vous transforme. Nous faisons route ensemble, mes amis. Nous sommes heureux de voir la lumière grandir en vous et nous sommes impatients de vous aider à passer de l'état d'erreur humaine et d'obscurité à celui de lumière, de joie et de liberté. Cela est à votre portée, mes amis, tout près de vous. Cela attend votre désir, votre empressement à vous laisser envelopper par l'étreinte de Dieu et par l'Amour de Dieu.
 
 Que Dieu vous bénisse, mon ami. Orion vous aime. Que Dieu vous bénisse tous, ainsi que le monde et l'humanité entière. Que Dieu vous bénisse. Orion vous aime.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

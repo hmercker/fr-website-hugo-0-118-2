@@ -30,3 +30,7 @@ Ceux que vous rencontrerez en tireront un immense bienfait. Bien entendu, c’es
 Je suis Estelle. Je suis ici pour vous encourager. Nous — notre grande assemblée d’esprits de lumière — demeurons à vos côtés, à la disposition de chacun d’entre vous, tandis que vous poursuivez votre quête et votre croissance dans la vérité. Telle est notre mission, tel est notre engagement. C’est là le reflet de notre amour pour vous et pour ce que vous accomplissez dans le monde.
 
 Nous ferons route ensemble, mes amis, âmes bénies que vous êtes. Puissiez-vous continuer à trouver votre voie sur le chemin de la vérité. Merci de m’avoir écoutée ; que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

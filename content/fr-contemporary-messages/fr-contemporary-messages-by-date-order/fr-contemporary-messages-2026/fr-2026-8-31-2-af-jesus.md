@@ -20,3 +20,7 @@ Je vous dis cela parce que vous grandissez dans l’Amour du Père, et que votre
 La compréhension grandira, la clarté viendra, et bien des choses seront accomplies. Là où vous ne percevez pas encore vos accomplissements, nous, nous les voyons ; Dieu les connaît, et c’est là l’essentiel. Il s’agit, pour vous, de marcher dans la foi, mes bien-aimés. Marchez dans la foi et ayez confiance : vous êtes guidés, et vous le serez durant tous les jours de votre vie, et au-delà. De nombreuses bénédictions vous sont encore réservées, à vous comme aux autres.
 
 Beaucoup vous sera donné, et vous connaîtrez des éveils successifs, âmes bien-aimées. Je viens prier avec vous, mes chers amis. Je viens être auprès de vous dans l’amour. Je suis votre frère. Je suis Jésus, et je vous aime. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

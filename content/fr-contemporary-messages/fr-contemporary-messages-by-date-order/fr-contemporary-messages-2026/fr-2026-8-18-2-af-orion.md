@@ -38,3 +38,7 @@ Faites en sorte que ce sentier soit bien tracé et facile à emprunter. Vous nou
 Ressentez-le, imprégnez-vous-en. Recherchez cet amour suprême. Tout le reste apparaîtra alors sous un jour nouveau, apportant des bénédictions à chacun d’entre vous. Que Dieu vous bénisse, mes amis.
 
 Je suis Orion, votre ami ; celui qui veille sur vous, celui qui ne vous abandonnera jamais, celui qui se réjouit du chemin que vous parcourez et qui est présent pour vous aider, vous soutenir et vous accompagner tout au long de ce voyage. Que Dieu vous bénisse, mes amis. Mon amour vous accompagne. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

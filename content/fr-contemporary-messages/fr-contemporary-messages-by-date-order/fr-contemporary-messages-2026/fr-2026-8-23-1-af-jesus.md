@@ -32,3 +32,7 @@ Vous possédez tous cette Vérité. Elle vit en vous ; c'est une lumière qui br
 Cela arrivera, je vous l'assure. Pourtant, lorsque vous vous y consacrez avec le désir d'être les instruments de Dieu, vous accélérez le processus et le cheminement ; vous apportez réconfort et paix là où, autrement, régneraient un grand tumulte et une profonde souffrance. Mes bien-aimés, défendez la vérité et soyez cette lumière. Dieu vous bénira pour cela, et nous serons à vos côtés tandis que vous accomplirez ces efforts dans la lumière. L'amour que Dieu vous porte est plus grand que tout ce que vous pouvez imaginer ou comprendre à l'heure actuelle. Ouvrez-vous à ce don et à cette bénédiction, et vous serez véritablement bénis en ces moments partagés. Je suis toujours avec vous ; je continuerai à cheminer avec chacun de vous et à vous encourager sur cette voie de service, de lumière et de vérité. Nous sommes avec vous. Les anges de Dieu sont avec vous. Tout est béni en cet instant. Nous nous élevons vers cette grande Demeure de Paix pour en connaître les bénédictions.
 
 Que Dieu vous bénisse, mes bien-aimés. Je suis Jésus. Je suis avec vous et je vous aime. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

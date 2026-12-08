@@ -58,6 +58,7 @@ Jésus | [S'ouvrir à l'Amour du Père et à la transformation à venir de l'hum
 Jésus | [Appel à devenir les agents de changement de Dieu par l'Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-12-1-af-jesus/) | 12 Juillet 2026 
 Jésus | [Ouvrez votre âme au don de l'Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-17-1-af-jesus/) | 17 Juillet 2026 
 Jésus | [Marcher ensemble vers le Royaume Céleste](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-19-1-af-jesus/) | 19 Juillet 2026 
+Jésus | [Communion avec Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-23-2-em-jesus/) | 23 Juillet 2026
 Jésus | [Des phares de lumière dans le grand plan de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-2-1-af-jesus/) | 2 Août 2026 
 Jésus | [Le chemin éternel de l'éveil de l'âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-9-1-af-jesus/) | 9 Août 2026
 Jésus | [Bien-aimés instruments de Dieu : marcher dans l'amour et le service](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-16-1-af-jesus/) | 16 Août 2026 
@@ -80,6 +81,8 @@ Jésus | [Soyez des instruments de vérité, de lumière et d’amour](/fr-conte
 Jésus | [L’amour sans jugement](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-25-1-af-jesus/) | 25 Octobre 2026
 Jésus | [Perceptions et compréhensions découlent naturellement du développement de l’âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-30-1-af-jesus/) | 30 Octobre 2026
 Jésus | [Soyez des exemples vivants de la vérité que vous connaissez](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-1-1-af-jesus/) | 1 Novembre 2026 
+Jésus | [Le moment est venu d’être les canaux de l’amour et de la lumière de Dieu dans le monde](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-8-1-af-jesus/) | 8 Novembre 2026
+Jésus | [Questions-réponses avec Jésus](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-21-1-af-jesus/) | 21 Novembre 2026
 
 
 

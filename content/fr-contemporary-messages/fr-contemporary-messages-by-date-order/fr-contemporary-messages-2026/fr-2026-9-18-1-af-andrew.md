@@ -28,3 +28,7 @@ C'est ce qui se cache derrière ces mots. Qu’est-ce qui se cache derrière vot
 Chaque âme aspire à cela, mais très peu le comprennent. Ils ne réalisent pas que c’est dans leur vulnérabilité, leur ouverture d’esprit, que vient la véritable Touche de Dieu et que dans cette vulnérabilité se trouve une grande force, une grande capacité à être vraiment ce qu’ils sont censés être, à être vraiment eux-mêmes. Continuez à enseigner la vérité avec humilité et grâce. Favorisez la paix et l’harmonie et surtout l’amour. Vous réussirez dans vos entreprises et serez fort dans votre présence.
 
 Que Dieu vous bénisse, mes amis. Je suis André. Que l’Amour de Dieu continue à se déverser abondamment en vous. Cela informera tout et guidera tout, permettra à cet Amour de s’éveiller et de se transformer. C’est la bénédiction la plus magnifique de toutes et c’est à vous, mes bien-aimés, que vous la demandez. Que Dieu vous bénisse. André vous aime. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

@@ -25,3 +25,7 @@ Je suis Judas. Que Dieu vous bénisse.
 <small>
 
 1. <large id="f1"> Message de Charlie Chaplin lu précédemment (reçu par JBW le 19/09/2019)[↩](#a1)
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

@@ -28,3 +28,7 @@ Nous comprenons vos épreuves. Nous les percevons bien plus profondément que vo
 Persévérez dans vos efforts, mes bien-aimés, magnifiques enfants de Dieu ; nous poursuivrons les nôtres, et ensemble, nous constituerons une force redoutable pour transformer ce monde qui a tant besoin de ces bénédictions. Je suis Confucius, et je vous aime, mes bien-aimés. Je suis avec vous. Ne doutez jamais que, tout comme moi, tant d’autres êtres issus du Royaume céleste continuent de vous soutenir, de prier avec vous, de vous élever et de vous protéger. Nous plaçons un grand espoir dans les efforts que vous déploierez pour ouvrir à l’humanité la porte de la vérité. Que Dieu vous bénisse tous. Confucius vous aime ; je vous apporte, à vous toutes, âmes bien-aimées, ma bénédiction et la paix.
 
 Que Dieu vous bénisse. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

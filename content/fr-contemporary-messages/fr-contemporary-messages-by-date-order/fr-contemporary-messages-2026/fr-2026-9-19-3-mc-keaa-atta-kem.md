@@ -19,3 +19,7 @@ Comme vous l’avez entendu, il s’agit d’un cheminement progressif. Vous dev
 
 Alors que vous êtes assis dans ce cercle, en laissant votre esprit redescendre dans votre cœur pour percevoir les aspirations de votre âme — ce désir profond qui aspire à être auprès de Dieu —, vous ferez l’expérience d’un afflux, d’un « Toucher de Dieu » (tel que seul Dieu peut vous toucher) ; une bénédiction qui appartient au domaine purement divin. Je suis Keea Atta Kem, et je suis très heureuse de voir ici de si belles âmes, en quête, en recherche, en plein éveil sur leur chemin. Que Dieu vous bénisse tous.
 
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)
+

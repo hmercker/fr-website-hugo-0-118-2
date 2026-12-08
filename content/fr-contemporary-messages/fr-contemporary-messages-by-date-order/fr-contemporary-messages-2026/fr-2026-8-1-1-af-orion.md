@@ -22,3 +22,7 @@ Chacun de vous participe à cette correction. Vous vivez cette correction et vou
 Mes amis bien-aimés, nous marchons ensemble dans cette lumière. Vous bénéficiez de tout le soutien nécessaire. Vous êtes bénis, et doublement bénis, par le Toucher de Dieu sur vous. Tous les êtres — vos amis stellaires, vos amis célestes et les esprits lumineux — se rassemblent autour de vous, car vous incarnez l'espoir pour le monde, le changement à venir et le plan de Dieu pour le salut de l'humanité. Vous en faites partie intégrante. En vérité, alors que vous poursuivez ce chemin de service, vous serez surpris par ce qui adviendra, par les portes qui s'ouvriront et par les possibilités qui se manifesteront.
 
 Puissiez-vous être bénis, mes magnifiques amis, en ce voyage si merveilleux, si important et si puissant. Je vous remercie pour vos efforts. Je suis toujours avec vous dans ces efforts, tout comme ceux que je représente. Nous sommes tous avec vous, mes amis. Que les bénédictions soient sur vous. Son amour pour vous, chers amis.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

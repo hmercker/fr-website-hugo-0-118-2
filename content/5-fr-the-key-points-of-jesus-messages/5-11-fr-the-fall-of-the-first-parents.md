@@ -13,6 +13,10 @@ Le passage biblique relative à « la chute » d’Adam et d’Eve doit être co
 
 Les seuls esprits dans le monde des esprits sont ceux qui ont été mortels à un moment donné et qui ont vécu une vie plus ou moins longue sur terre. Chaque fois que des anges sont mentionnés dans la Bible, ou plutôt dans le Nouveau Testament, que ce soit par Jésus ou ses apôtres, le mot ange fait toujours référence à l'esprit d'un mortel qui a franchi la frontière entre la vie et la mort, comme on l'entend communément.
 
+A l'époque où fut écrite la Génése, de nombreux points de vue, au sujet de la création du monde de l’homme, s’étaient cristallisés, dans une forme assez définie, dans cette région du monde et même dans l’Extrême-Orient. L'une de ces idées fixes était que le monde était équilibré entre les forces du bien et du mal. Il semblait à l’homme de cette époque qu’il était contraint par ces contrastes de la nature comme mâle et femelle, lumière et obscurité, ciel et terre, terre et eau et beaucoup d’autres phénomènes d’un genre similaire.
+
+Il semblait donc naturel pour l’homme de conclure que le bien et le mal étaient aussi des forces qui s’équilibraient ou, devrais-je dire, étaient en conflit l’une avec l’autre. Comme ces gens n’aimaient pas les concepts abstraits, ils ont cherché à revêtir ces concepts et à les faire apparaître d’une manière qui soit plus compréhensible. 
+
 **Auteur** | **Titre du message** | **Date du message**
 ---|---|---
 Aman | [Aman, le premier parent révèle sa tentation et sa chute](/fr-james-padgett-messages/fr-padgett-messages-date-order/fr-padgett-messages-1915-1/fr-1915-8-29-1-jep-aman/) | 29 Août 1915
@@ -24,3 +28,4 @@ Anne Rollins | [Comment tous les hommes peuvent devenir des Anges Divins et comm
 Jésus | [45ème Révélation : Je mettrai l’inimitié entre le serpent et la semence de la femme](/fr-samuels-messages/fr-revelations/fr-rev-45-1955-4-20-45-samuels-jesus/) | 20 Avril 1955
 Judas | [Les Archanges et Satan](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2001/fr-2001-11-8-1-hr-judas/) | 8 Novembre 2001
 Aman | [Le déroulement de la chute](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2007/fr-2007-1-29-1-fab-aman/) | 29 Janvier 2007
+

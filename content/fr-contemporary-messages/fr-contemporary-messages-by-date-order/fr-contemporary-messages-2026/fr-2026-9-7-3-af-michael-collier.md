@@ -124,3 +124,7 @@ Cependant, comme vous avez tous été conditionnés et limités par des œillèr
 Vous devez aller plus profondément. Vous devez voir avec les yeux de l’âme et accorder votre confiance à cette vision. Il vous faut passer de la conscience matérielle à celle de l’âme, en empruntant ce sentier encore et encore, jusqu’à ce qu’il devienne un chemin familier, vous permettant ainsi d’accéder à ces expériences à volonté. De cette manière, vous prouverez à vous-mêmes ce qu’est la réalité — non pas la réalité telle que conçue par le mental, mais la réalité de l’âme et celle de Dieu. Ces expériences sont libératrices, fascinantes, joyeuses et merveilleuses. Merci.
 
 Conclusion : Merci, Michael. Nous remercions les anges qui nous entourent, ainsi que Dieu, de nous accorder le privilège de recevoir des messages d’encouragement et de soutien si personnalisés sur le chemin de notre âme. Nous vous aimons, nous vous adorons et, par-dessus tout, nous offrons notre amour à Dieu en retour pour tout ce qu’Il ​​nous a donné.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

@@ -24,3 +24,7 @@ Je vous remercie pour ce moment ; je me retirerai, vous laissant à votre prièr
 Que Dieu vous bénisse tous de Son Amour.
 
 Je suis Paul.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

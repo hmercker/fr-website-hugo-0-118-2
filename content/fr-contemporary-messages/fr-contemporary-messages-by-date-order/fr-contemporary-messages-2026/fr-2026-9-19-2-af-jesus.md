@@ -18,3 +18,7 @@ Quelle que soit votre perspective, quels que soient les actes de votre vie que v
 Ce don vous libérera, mes bien-aimés, de toutes vos entraves, de vos dilemmes, de vos souffrances et de vos angoisses. Tout cela s’évanouira sous l’effet de la bénédiction de cet Amour déversé sur votre âme. Je viens vous supplier d’accepter ce don, de vous reposer dans les bras de Dieu qui vous aime tant. Que ces bénédictions soient vôtres, mes bien-aimés, pour toute l’éternité.
 
 Je suis Jésus, et je viens dans l’amour. Que Dieu vous bénisse tous dans la Lumière de Son Amour. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

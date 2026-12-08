@@ -62,5 +62,8 @@ St Luc | [Paix](/fr-contemporary-messages/fr-contemporary-messages-by-date-order
 Care Darby Walsh | [Est-ce étonnant ?](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-9-1-jw-care-darby-walsh/) | 9 Novembre 2026
 Hazrat Inayat Khan | [L’univers est un chant qui fredonne l’amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-16-1-jw-hazrat-inayat-khan/) | 16 Novembre 2026
 St Paul | [Foi, espérance et charité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-20-1-jw-st-paul/) | 20 Novembre 2026
+Judas | [L’Église sans murs](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-23-1-jw-judas/) | 23 Novembre 2026
+Yogananda et François d'Assise | [Dieu est plus proche que votre prochaine respiration](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-30-1-jw-yogananda-francis-of-assisi/) | 30 Novembre 2026
+St Luc | [Le temps de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-12-2-1-jw-st-luke/) | 2 Décembre 2026
 
 [Lien vers Messages Contemporains selon le Médium de Réception](/fr-contemporary-messages/6-2-fr-contemporary-messages-per-medium/)

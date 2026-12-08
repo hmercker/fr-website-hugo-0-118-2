@@ -11,11 +11,11 @@ weight:
 
 Daniel - reçu par FAB le 26 et 27 Août 2007, Santa Cruz, Californie, USA.
 
-C’est moi, Daniel.
+C’est moi, Daniel<sup id="a1">[1](#f1)</sup>.
 
 Vous suivez les conseils correctement en mettant temporairement de côté votre travail avec Shakespeare, afin de vous concentrer, dans votre travail pour Dieu, sur d’autres tâches, dont cette canalisation particulière fait partie.
 
-[J’ai dit à travers M. Padgett](/fr-james-padgett-messages/fr-padgett-messages-date-order/fr-padgett-messages-1915-1/fr-1915-7-21-1-jep-daniel/) : *« Un jour, je vous raconterai mon expérience de la connaissance de cet amour, comment je suis devenu convaincu de la véritable mission et de la vérité de l’enseignement de Jésus, comment cet amour est entré dans mon âme et a abouti à me faire devenir un chrétien. »*
+[J’ai dit à travers M. Padgett](/fr-james-padgett-messages/fr-padgett-messages-date-order/fr-padgett-messages-1915-1/fr-1915-7-21-1-jep-daniel/) : *« Un jour, je vous raconterai mon expérience de la connaissance de cet amour, comment je suis devenu convaincu de la véritable mission et de la vérité de l’enseignement de Jésus, comment cet amour est entré dans mon âme et a abouti à me faire devenir un Chrétien. »*
 
 Je vais maintenant donner cette information. La mort de M. Padgett m’a empêché de canaliser ce qui va suivre maintenant.
 
@@ -34,6 +34,18 @@ Alors j’ai commencé à prier pour l’Amour. Quand je l’ai senti pour la pr
 La pièce manquante était ainsi fournie, et j’ai senti un accomplissement que je n’avais jamais connu auparavant. Et mon bonheur est devenu beaucoup plus profond.
 
 Ainsi, j’ai brièvement décrit mon parcours vers la voie Divine. Ce fut un chemin très facile pour moi de suivre, parce que je me suis rendu compte, rétrospectivement, que Dieu m’avait préparé pour cela par mes expériences de vie et par ma personnalité.
+<small>
+
+1. <large id="f1"> Les différents messages communiqués par Daniel sont listés ci-dessous :[↩](#a1)
+
+**Auteur** | **Titre du message** | **Date du message**  
+---|---|---
+Daniel | [Le don de discernement](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-1969/fr-28-1969-10-3-anonymous-daniel/) | 3 Octobre 1969
+Daniel | [Compliments sur la réunion ensemble pour la guérison](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/fr-2024-2-8-1-af-daniel/) | 8 Février 2024
+Daniel | [Rapport de progression](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-11-3-2-em-daniel/) | 3 Novembre 2025 
+Daniel | [Nous travaillons ensemble](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-15-2-em-daniel/) | 15 Juin 2026
+Daniel | [Dieu vous utilise au sein de ces cercles](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-22-2-em-daniel/) | 22 Juin 2026
+Daniel  | [Ne compliquez pas la simplicité de l’Amour et de la Vérité de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-13-1-af-daniel/) | 13 Octobre 2026 
 
 
 ### [**Lien vers les messages des années 2007**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2007/)

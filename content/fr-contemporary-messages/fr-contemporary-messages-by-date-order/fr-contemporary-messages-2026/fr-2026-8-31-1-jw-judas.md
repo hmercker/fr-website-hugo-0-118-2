@@ -20,3 +20,7 @@ Vous qui avez été témoins de bien des miracles en dirigeant votre amour et vo
 Sans pour autant vous suggérer de vous retirer du monde — continuez à dénoncer l’injustice et à interpeller les puissants —, je vous encourage à aimer ces âmes, à prier pour elles. Vous pouvez certainement constater le changement que cela a opéré en votre âme ; et votre âme sait que, lorsque vous accordez ses aspirations à l’amour de Dieu, les cieux s’ouvrent. Il n’est pas difficile de prendre un instant pour suspendre vos réflexions, vos inquiétudes et vos peurs, afin de vous tourner vers Dieu — comme vous le faites déjà — et de vous tourner vers Lui aussi pour ceux qui ne le font pas. Car eux aussi ont besoin d’une bénédiction. Demeurez dans le calme, mes frères et sœurs. Ouvrez-vous au grand amour de notre Créateur et portez ce don au monde. Je suis votre frère et votre ami.
 
 Je suis Judas. Allez en paix.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

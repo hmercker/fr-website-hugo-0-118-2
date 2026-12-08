@@ -19,7 +19,6 @@ Parmi toutes les âmes présentes sur cette Terre, vous faites partie de celles 
 
 Il est primordial que votre amour demeure, en tout temps, actif et tourné vers les autres, afin d’attirer ces âmes. Car elles sont très nombreuses, sur cette Terre, à chercher ; beaucoup aspirent à suivre ce chemin, mais ne parviennent pas encore à le trouver. Elles ont besoin de quelqu’un pour leur montrer la voie, tout comme notre frère Jésus vous l’a montrée. Elles ont besoin de quelqu’un pour les guider. Prenez cela à cœur, chers frères et sœurs sur le plan terrestre. Faites-en votre mission. Restez ouverts. Apportez cet amour dans chacune de vos conversations et ayez confiance : vous parlez au nom de Dieu, votre Père aimant, qui vous a envoyés ici avec cette mission. Je suis votre sœur Jeanne d’Arc, et je vous remercie de vous être ainsi rassemblés dans la prière, alors que nous sommes élevés, une fois de plus, vers ce lieu où votre amour peut rayonner avec plus d’éclat, où vous ressentirez une paix plus profonde, et où vous pourrez communier avec la Source de tout amour. Puissiez-vous être ouverts à recevoir toutes les bénédictions de Dieu. Mon amour vous accompagne, tout comme celui de nous tous dans le Royaume Céleste. Que Dieu vous bénisse.
 
-
 ### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
 
 ### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

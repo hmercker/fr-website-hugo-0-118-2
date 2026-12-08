@@ -30,3 +30,7 @@ Si vous vous trouvez dans cet état exalté, alors les moyens et les voies que v
 Que Dieu vous bénisse sur ce chemin. Je suis avec vous. Nombreux sont ceux qui vous accompagnent dans ce voyage, animés par un immense amour pour vous et par le vif désir de vous voir accomplir cette mission : accéder à ce lieu de lumière magnifique, de grâce, d’amour et de joie, de force, de perceptions profondes de l’âme, où les dons de l’âme s’éveillent et se manifestent. Oh, quel trésor ! Quel émerveillement que ce voyage ! Nous avançons tous, mes amis, tout en continuant à recevoir ce don inestimable qu’est l’Amour de Dieu ; même ceux d’entre nous qui ont déjà été purifiés et transformés continuent de se transformer, d’évoluer, de s’ouvrir et de s’éveiller.
 
 C’est un voyage éternel, un périple empreint d’émerveillement et de splendeur, où la vérité cosmique et la Vérité Divine pénètrent votre conscience, vous menant vers la plénitude de votre capacité à connaître, à ressentir, à aimer et à comprendre la vérité de l’univers de Dieu. Que Dieu vous bénisse, mes chers amis. Je suis Orion, et je vous aime infiniment, âmes bien-aimées. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

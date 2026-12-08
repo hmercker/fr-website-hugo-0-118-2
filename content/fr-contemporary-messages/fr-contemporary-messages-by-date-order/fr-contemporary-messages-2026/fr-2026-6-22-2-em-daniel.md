@@ -9,7 +9,7 @@ weight:
 ---
 ### Dieu vous utilise au sein de ces cercles
 
-Daniel - reçu par Elizabeth Mack le 22 Juin 2026, Cercle de Lumière en ligne, Liverpool, NY, États-Unis.
+Daniel<sup id="a1">[1](#f1)</sup> - reçu par Elizabeth Mack le 22 Juin 2026, Cercle de Lumière en ligne, Liverpool, NY, États-Unis.
 
 De nombreux anges Célestes sont présents ici, mais c’est moi qui m’avance pour prendre la parole. Je suis Daniel. Je viens vous offrir mes bénédictions, ainsi que celles du Père, pour le développement de votre âme ; car c’est là, en vérité, le but et l’intention essentiels de vos rassemblements, bien qu’il existe également d’autres raisons et objectifs, tant sur le plan individuel que collectif. Votre Père Céleste reconnaît l’amour que vous éprouvez les uns pour les autres, ainsi que l’amour collectif qui s’exprime lorsque vous vous réunissez. Il utilise cela pour élever vos états intérieurs vers une harmonie. C’est là l’un des objectifs de ces cercles de rassemblement, qui servent aussi à attirer les âmes en quête de vérité et à illuminer la Terre.
 

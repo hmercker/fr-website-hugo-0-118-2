@@ -26,3 +26,7 @@ Vous avez été richement bénis, et vous poursuivez votre œuvre en tant que me
 Mon amour est avec vous. Mon amour est avec vous. Que Dieu vous bénisse. Sur le chemin du service, de l’éveil de l’âme et de la transformation, cet amour se manifeste en abondance. Il se manifeste à mesure que vous avancez dans la lumière. Il se manifeste lorsque la Volonté de Dieu s’accomplit à travers vous. Il se manifeste dans le service et par de nombreuses bénédictions, alors que Dieu fait de vous Ses instruments — en ces temps-ci comme dans les jours à venir — dont la puissance contribuera à transformer ce monde, le faisant passer des ténèbres à la lumière.
 
 Que Dieu vous bénisse, mes bien-aimés. Que Dieu vous bénisse. C’est dans Son Amour que nous trouvons tous notre vie, nos bénédictions, notre sens et notre raison d’être. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

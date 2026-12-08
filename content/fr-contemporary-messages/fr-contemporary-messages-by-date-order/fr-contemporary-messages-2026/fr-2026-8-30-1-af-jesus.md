@@ -34,3 +34,7 @@ J'ai levé les yeux vers le toit de ce bâtiment, cette « Salle de la Paix » ;
 <small>
 
 1. <large id="f1"> La prière d'ouverture a été prononcée en français par un membre de la communauté.[↩](#f1)
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

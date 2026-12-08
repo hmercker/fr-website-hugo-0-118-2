@@ -26,4 +26,7 @@ Je suis Keea Atta Kem. Je vous aime tous. Que votre journée soit bénie, car no
 
 1. <large id="f1"> En référence aux célébrations du 50e anniversaire de mariage d'Al et Jeanne Fike, alors à venir, le 25 juillet 2026.[↩](#a1)
 
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)
 

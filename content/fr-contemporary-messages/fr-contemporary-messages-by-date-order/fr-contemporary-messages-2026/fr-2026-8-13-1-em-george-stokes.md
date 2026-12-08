@@ -17,7 +17,6 @@ Vous, qui êtes des lumières sur Terre, vous, instruments de Dieu, priez. Priez
 
 Priez, et ayez foi dans le fait que ces enfants reçoivent tout ce qu’ils sont en mesure de recevoir ; leurs âmes s’allègent, s’adoucissent et accueillent l’Amour qui y pénètre. Offrez-leur, vous aussi, votre amour. Attendez-vous au meilleur, à ce qu’il y a de plus aimant pour vos frères et sœurs sur Terre, et ayez confiance en Dieu — en Ses actions visant à élever l’humanité. Car ce processus est déjà à l’œuvre dans de nombreuses régions du globe, menant, à terme, à l’harmonie, à la paix et à l’amour au sein de ce royaume terrestre ; et vous participez, vous aussi, à cette transformation. Sachez que vous êtes des ouvriers de Dieu, contribuant activement à la transformation de cette planète. Que Dieu vous bénisse. Que Dieu vous bénisse, vous tous qui priez pour vos frères et sœurs, qui priez pour être des instruments entre Ses mains et qui priez pour œuvrer au nom de Dieu. Je suis votre frère George et je continuerai à prier avec vous.
 
-
 ### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
 
 ### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

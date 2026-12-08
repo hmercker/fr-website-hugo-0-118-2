@@ -19,6 +19,9 @@ Alors que vous poursuivez vos discussions sur la création de refuges face à l'
 
 Au-dessus de toutes ces considérations se trouve la prière. Non seulement la prière pour être guidé, mais aussi les prières pour le monde, pour la Terre et pour vos frères et sœurs ; et par-dessus tout, priez — comme vous le faites — pour que l'Amour de Dieu pénètre vos âmes et les transforme, en y apportant la guidance que nous, anges célestes, offrons. N'oubliez jamais que nous sommes à votre disposition et que nous prenons plaisir à vous influencer et à vous guider, tout en respectant toujours votre libre arbitre. Mais lorsque vous priez pour l'Amour de Dieu, votre âme s'harmonise avec Sa volonté et vous vous retrouvez portés par le magnifique courant de la grâce. Que cette bénédiction repose sur chacun de vous, et que votre belle communauté d'âmes soit toujours guidée et bénie par l'Amour du Père Céleste. Portez-vous bien. Soyez en paix. Laissez vos peurs se transformer en foi en l'Amour de Dieu. Je suis votre frère et votre ami des Cieux Célestes, et je vous aime. Je suis Luc, le Médecin. Allez en paix.
 
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)
 
 
 

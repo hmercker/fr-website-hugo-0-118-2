@@ -21,9 +21,6 @@ Je vous remercie de m’avoir permis de m’exprimer ; sur ce, je me retire, com
 
 **Jean Hughes** : Je suis là, Jean Hughes. Nous vous élevons vers des sphères supérieures. Nous nous rapprochons de Dieu, afin que vous soyez guéris de vos inquiétudes et de vos préoccupations, car il se passe énormément de choses sur votre plan terrestre en ce moment. Ressentez l’amour. Soyez en paix et faites rayonner la vérité de votre amour.
 
-
-
-
 ### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
 
 ### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

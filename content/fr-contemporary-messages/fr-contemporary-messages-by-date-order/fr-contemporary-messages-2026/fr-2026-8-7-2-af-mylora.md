@@ -24,3 +24,7 @@ Vous devez prendre conscience que, pour être en harmonie avec l'intention et le
 C’est ce qui est requis. Dans la vie qui est la vôtre, en contribuant à la création par vos prières et votre désir d’être en harmonie avec Dieu, vous deviendrez ces instruments de lumière, ce magnifique canal d’amour. C’est cela qui guérira le monde, et ce moment approche. Les changements ouvriront les portes, les opportunités et les portails vous permettant de servir Dieu de bien des façons. Cela arrive, mes chers amis. Cela arrive. Que Dieu vous bénisse. Je suis Mylora. Je vous aime.
 
 Je suis à vos côtés pour vous aider et vous envelopper, pour vous aimer et vous guider, tout comme de nombreux anges — et bien d'autres encore — se présentent en cette période de besoin. Que Dieu vous bénisse, mes bien-aimés. Mylora vous aime. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

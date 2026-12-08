@@ -1,7 +1,7 @@
 ---
 title: "Les vents du changement soufflent"
 menu_title: ""
-description: "André, reçu par Albert Fike : « … Mes amis, des changements sont à venir. Ils soufflent sur le monde entier, non seulement le Souffle de Dieu, mais aussi … »"
+description: "Les vents du changement soufflent"
 date: 2026-02-03 16:00:01+00:01
 draft: False
 hidden: True

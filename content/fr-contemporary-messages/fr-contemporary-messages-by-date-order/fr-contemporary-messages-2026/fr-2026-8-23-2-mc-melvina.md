@@ -26,3 +26,7 @@ Je souhaite vous encourager sur ce chemin tout à fait extraordinaire ; car, ét
 C’est remarquable. C’est joyeux. C’est empreint d’une profonde révérence. Car Dieu Tout-Puissant a déposé Son Amour en vous. Vous vivez grâce à cet Amour, et l’expression de votre âme en est le reflet. Là où vous vous trouvez, ici et maintenant, sur vos chemins individuels, cet Amour rayonne à travers vous. Pourtant, bien d’autres merveilles vous attendent ; la lumière de votre âme est appelée à s’amplifier d’une manière que vos yeux matériels seraient incapables de percevoir. Mais les yeux de votre âme, eux, sont capables de contempler la Lumière de l’Amour de Dieu et la beauté de Sa création. Accueillez-en autant que vous le pouvez. Ainsi, le fleuve de l’Amour vous portera sur son cours avec plus de fluidité, plus de joie, et dans l’attente enthousiaste de merveilles à venir.
 
 Je suis Melvina. Merci d’avoir accueilli mon message et de m’avoir permis, pour la toute première fois, de m’exprimer et de communiquer par l’intermédiaire de cet instrument. Alors qu’elle se prépare pour ses voyages, j’ai la bénédiction de pouvoir la guider sur son chemin. Que Dieu vous bénisse tous dans Sa grâce. Mon amour vous accompagne. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

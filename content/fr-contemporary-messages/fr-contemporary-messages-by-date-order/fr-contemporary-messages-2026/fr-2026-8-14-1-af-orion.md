@@ -40,3 +40,7 @@ Puissiez-vous trouver votre voie, mes amis. Car il vous faut avancer, grandir, v
 Les potentiels qui résident en vous sont immenses. Venez découvrir ces richesses, mes amis. Permettez à Dieu d'agir à travers vous — Ses canaux bien-aimés — pour apporter au monde la paix, l'harmonie et la lumière, ainsi que la vérité et l'amour. Que Dieu vous bénisse, mes amis.
 
 Je suis Orion. Je continue de me consacrer à votre cheminement, celui de découvrir qui vous êtes et d'exprimer votre véritable nature, dans le service, l'amour et la lumière. Que Dieu vous bénisse, mes amis. Orion vous aime profondément. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

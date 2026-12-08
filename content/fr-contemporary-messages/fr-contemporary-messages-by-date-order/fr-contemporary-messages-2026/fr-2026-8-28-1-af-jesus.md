@@ -28,3 +28,7 @@ Mes bien-aimés, réfléchissez à ces choses. Ayez la foi, ayez confiance, nour
 De nombreuses bénédictions vous seront accordées, et elles rayonneront également vers autrui, grâce à votre décision de servir Dieu de cette façon. Mes bien-aimés, je suis votre frère et votre ami. Je suis Jésus, et je viens vous encourager. Je viens vous dire que chacun d’entre vous est un canal magnifique, puissant et bien-aimé du Père ; il vous appartient de découvrir toute l’ampleur et la profondeur de ce que vous pouvez accomplir dans ce monde. Soyez bénis, mes bien-aimés — véritablement bénis, profondément bénis — alors que vous continuez à rechercher Dieu et à explorer les voies du service, dans l’amour, la vérité et la lumière.
 
 Que Dieu vous bénisse, mes bien-aimés. Je suis avec vous. Je vous bénis en vous transmettant de la force, de la fermeté, une perception profonde de l’âme, une grande sagesse et un désir sincère de servir. Mes bien-aimés, je viens vous bénir, vous soutenir et vous encourager sur ce chemin — ce chemin divin. Que Dieu vous bénisse tous. Mon amour vous accompagne, aujourd’hui et pour toujours ; je suis toujours avec vous. Que Dieu vous bénisse dans la grâce de Son Amour. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

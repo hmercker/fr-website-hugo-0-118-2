@@ -22,3 +22,7 @@ Permettez-moi toutefois d'ajouter une petite mise en garde : présentez au monde
 Bien entendu, vous n'êtes pas tenus de suivre mon exemple ; je ne vous propose là qu'un modèle. Mais je m'adresse à ceux qui co-créent et souhaitent faire connaître au monde les vérités de l'Amour de Dieu, à l'instar de cette sœur ici présente avec ses cercles de guérison. Il ne s'agit pas d'un groupe religieux, mais d'un groupe spirituel ; elle y apporte cette aspiration de l'âme, ce baume de guérison, et beaucoup y trouvent la guérison, tandis que tous sont bénis. C'est là un parfait exemple de ce que vous pouvez accomplir. Alors, partagez la bonne humeur, la joie et la magnificence de ce don merveilleux avec tous, en toute simplicité. Racontez vos histoires comme vous vous sentez inspirés de le faire, et vous bénirez le monde. Je vous soutiendrai, tout comme la vaste multitude des anges Célestes, dans l'Amour de Dieu. Oh, je vous remercie pour ce moment partagé avec ce groupe magnifique. Avec tout mon amour et les bénédictions de Dieu, je me retire. Je suis votre frère et votre ami, dans le Christ. 
 
 Je suis Charlie Chaplin. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

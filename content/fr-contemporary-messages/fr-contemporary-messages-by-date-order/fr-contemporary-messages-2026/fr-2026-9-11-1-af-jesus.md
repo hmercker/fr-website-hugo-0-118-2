@@ -18,3 +18,7 @@ Je connais chacun d’entre vous. Je vous connais. Mon désir est que vous appre
 Vous êtes tous des enfants de Dieu, tout comme moi, et nous entreprenons ensemble ce voyage vers l’unité avec notre Père céleste. Ouvrez-vous, mes bien-aimés, au miracle, à l’émerveillement qu’offre ce don d’Amour, offert librement et en abondance. Mes bien-aimés, nous sommes dans la grâce de Dieu, dans la sainteté de Son Toucher. Ressentez-en la chaleur. Sentez le souffle de Dieu sur vous, et puissiez-vous être élevés vers une grande lumière.
 
 Que Dieu vous bénisse, mes bien-aimés. Je suis avec vous, tout comme beaucoup d’autres. Je suis Jésus, Maître du Royaume céleste, et véritablement votre ami. Que Dieu vous bénisse. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

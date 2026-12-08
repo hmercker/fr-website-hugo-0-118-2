@@ -20,3 +20,7 @@ Ensemble, nous parcourrons un chemin qui apportera des ouvertures, des transform
 Je serai parmi vous durant toute la durée de votre rassemblement, tout comme de nombreux anges. La Main de Dieu continuera de vous bénir et de vous éveiller. Tout concourt à votre faveur, mes bien-aimés. Tirez pleinement profit de ce qui vous est offert.
 
 Que Dieu vous bénisse. Je suis Jésus. Je suis avec vous dans l’amour. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

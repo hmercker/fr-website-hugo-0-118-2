@@ -34,3 +34,7 @@ Le pouvoir de l'amour se manifeste de bien des façons. Tel est le destin de l'h
 Il est temps de regarder véritablement, mes amis. Il est temps de faire preuve d'une véritable repentance envers Dieu et de rechercher Son Amour, Sa sagesse, Sa paix et Sa Vérité afin qu'ils pénètrent votre conscience ; ainsi, vous pourrez agir en parfaite harmonie avec la Volonté de Dieu et Son plan pour le salut de l'humanité. Vous détenez la clé. Cette clé est Son Amour. Utilisez-la maintenant pour actionner la serrure, ouvrir la porte de la véritable conscience de l'âme et y trouver votre liberté, votre joie ainsi que la puissance que confère l'amour.
 
 Que Dieu vous bénisse, mes amis bien-aimés. Sachez que nous sommes proches ; à mesure que les conditions s'intensifient, nous le serons davantage encore, tandis que l'Amour et les bénédictions de Dieu continuent de se déverser sur ce monde. Que Dieu vous bénisse, mes amis bien-aimés. Je suis Aaron. Je marche à vos côtés. Vous pouvez faire appel à ma force, à ma clarté et à mon amour. Je suis avec vous, tout comme beaucoup d'autres. Nous marchons à vos côtés, pas à pas, souffle après souffle. Nous sommes avec vous. Que Dieu vous bénisse, êtres bien-aimés. Que Dieu vous bénisse tous. Dans Son Amour.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

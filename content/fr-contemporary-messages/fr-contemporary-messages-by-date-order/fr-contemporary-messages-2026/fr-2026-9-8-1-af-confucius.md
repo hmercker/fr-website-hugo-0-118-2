@@ -36,3 +36,7 @@ C’est ainsi que le monde sera transformé, mes amis bien-aimés, mes magnifiqu
 Les dons de votre âme se manifesteront dans toute leur beauté, leur gloire et leur puissance, capables de transformer le monde. Que Dieu vous bénisse, âmes bien-aimées. Je suis à vos côtés dans vos efforts, tout comme le sont tant d’autres. Sachez-le. Appuyez-vous sur cette certitude. Soyez forts, car vous êtes entourés d’une immense force ; la lumière et tout ce qui est bon sont avec vous, et ne vous quitteront jamais.
 
 Que Dieu vous bénisse, êtres chers. Confucius vous aime. Ô, petits oiseaux, petits oiseaux, envolez-vous vers Dieu et chantez vos mélodies ; Dieu se réjouira de ce que vous exprimez depuis vos magnifiques âmes. Que Dieu vous bénisse et vous garde dans Son Amour.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

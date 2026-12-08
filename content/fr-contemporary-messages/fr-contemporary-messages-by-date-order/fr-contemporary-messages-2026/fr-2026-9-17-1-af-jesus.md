@@ -26,3 +26,7 @@ Votre groupe s’élargira pour accueillir des âmes variées — des individus 
 Mes bien-aimés, nous sommes humbles, et pourtant puissants. Nous sommes les instruments de Dieu dans ce monde. Puisse cette journée en être une illustration — une bénédiction qui apporte une compréhension nouvelle, vous permettant de percevoir plus clairement la puissance de votre propre rôle en tant qu’instruments, la grâce qui est présente, la manière dont cela influe sur le monde et la façon dont le monde y répond.
 
 Soyez bénis, mes bien-aimés. Je suis Jésus, votre frère et ami, et je chemine à vos côtés en ce jour, tout comme beaucoup d’autres. Que Dieu vous bénisse dans Son Amour — cet Amour éternel — et soyez éternellement bénis. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

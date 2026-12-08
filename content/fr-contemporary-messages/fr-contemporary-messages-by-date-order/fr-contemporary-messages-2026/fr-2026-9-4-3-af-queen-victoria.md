@@ -37,4 +37,8 @@ Reine Victoria | [Soyez fidèles, mais surtout, soyez forts et sages dans l'amou
 Reine Victoria | [Beaucoup travaillent ensemble pour la Voix Directe](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2017/fr-2017-11-3-2-af-queen-victoria/) |  3 Novembre 2017
 Reine Victoria | [Désire l’harmonie, la lumière, l’amour et la joie pour tous dans son pays : Guernesey](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2022/fr-2022-5-15-5-af-queen-victoria/) | 15 Mai 2022
 
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)
+
 

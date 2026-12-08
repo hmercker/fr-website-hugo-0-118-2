@@ -32,3 +32,7 @@ Mes amis bien-aimés, je vous aime. Que Dieu vous bénisse. Que Dieu vous bénis
 Lorsqu’il se tournait, des éclats dorés brillaient comme des étoiles, et des traînées de couleurs émanant des diamants emplissaient l’espace autour de lui. Ses cheveux auburn étaient ceints d’un bandeau d’or, orné lui aussi de symboles soulignés de rubis. À l’avant du bandeau s’élevait une petite pointe d’or, portant en son centre le symbole d’une étoile rayonnante. Il tenait dans sa main droite un bâton d'or surmonté d'une pierre ovale, laquelle agissait comme une loupe pour amplifier la lumière et la bénédiction qu'il souhaitait transmettre à ceux qui l'entouraient.
 
 Son apparence était saisissante et d'un grand dynamisme visuel. La lumière qui émanait de lui et de ses vêtements créait un spectacle grandiose d'énergie spirituelle. Tous les esprits présents s'inclinaient ou s'agenouillaient devant lui. L'atmosphère était empreinte de majesté et d'autorité. Je me sentais submergé par sa présence, tandis qu'il évoquait son rang de Maître des Cieux célestes. Ce fut une expérience mémorable et marquante, que j'espère ne jamais oublier.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

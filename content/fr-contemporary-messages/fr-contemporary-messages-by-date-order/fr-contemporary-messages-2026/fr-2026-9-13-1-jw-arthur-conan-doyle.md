@@ -20,3 +20,7 @@ Quant à toutes ces choses que vous avez cachées : si vous souhaitez entreprend
 Ainsi, je vous le dis : soyez des détectives de l’âme et de humbles serviteurs, et tous les détails que vous recherchez vous seront révélés dans l’Amour de Dieu. C’est une joie pour moi d’être ici avec vous tous, et je vous remercie pour ce moment, mon frère. Que Dieu vous bénisse chacun. 
 
 Je suis Arthur Conan Doyle.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

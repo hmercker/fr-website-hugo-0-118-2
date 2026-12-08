@@ -26,3 +26,7 @@ Car le grand trésor est l'Amour du Père. Lorsque vous vous réunissez dans ce 
 Je vous remercie. Je suis votre frère et votre ami, et je vous aime. 
 
 Je suis Yogananda. Que la paix de Dieu soit avec vous.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

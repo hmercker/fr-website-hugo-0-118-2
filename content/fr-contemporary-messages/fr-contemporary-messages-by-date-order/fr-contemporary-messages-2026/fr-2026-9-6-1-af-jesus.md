@@ -1,6 +1,6 @@
 ---
 title: "Le ministère de l’âme s’accomplit par le partage de vos expériences et la création de liens personnels"
-menu_title: "Le ministère de l’âme s’accomplit par le partage de vos expériences et la création de liens personnels"
+menu_title: 
 description: "Jésus, reçu par Albert Fike : « J’étais présent lorsque vous avez évoqué votre amour pour Dieu. J’étais présent lorsque vous avez parlé de la prière et de … »"
 date: 2026-11-05 06:00:01+00:01
 draft: False
@@ -36,4 +36,8 @@ Cela constituera la marque distinctive de vos ministères, de vos enseignements 
 Je suis présent à vos côtés et je vous encourage à continuer d’être cette lumière, et à apprendre les paroles de vérité qui s’expriment à travers l’âme. Ainsi, nous pourrons accomplir notre œuvre ensemble. Car, dans cet alignement de l’expression et de la vérité, se manifestera la puissance de la clarté et de l’amour, unis aux bénédictions de l’Amour de Dieu. Je vous aime.
 
 Je suis avec vous, et j’éprouve une immense joie lorsque vous êtes en communion avec Dieu et que vous parlez de Dieu dans la vérité. Votre ministère en est le reflet, et il continuera de l’être tout au long de votre cheminement sur Terre, mes bien-aimés. Nous marcherons ensemble, nous prierons ensemble, nous échangerons ensemble, et nous bénirons ensemble vos frères et sœurs dans la vérité de l’amour. Que Dieu vous bénisse, mes bien-aimés. Je suis Jésus. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)
 

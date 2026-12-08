@@ -18,3 +18,7 @@ Si vous acceptez d’arroser cette semence avec ces « Eaux vives », alors elle
 Mes amis, arrosez cette semence de vérité qui a été plantée. Accordez-vous un instant pour respirer et être en présence de Dieu, pour prier et vous ouvrir à Lui. Vous ne regretterez jamais ces moments ; ils deviendront plus précieux que la vie elle-même, à mesure qu’ils s’épanouiront en une expression consciente et une compréhension véritable de l’amour. Il suffit de demander, mes chers amis ; nous vous offrons donc un don inestimable, quelque chose de véritablement divin.
 
 Que Dieu vous bénisse. Je suis Mylora. Je vous aime tous et je vous apporterai mon aide. Je serai à vos côtés alors que vous continuez à rechercher cette belle bénédiction. Que Dieu vous bénisse tous.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

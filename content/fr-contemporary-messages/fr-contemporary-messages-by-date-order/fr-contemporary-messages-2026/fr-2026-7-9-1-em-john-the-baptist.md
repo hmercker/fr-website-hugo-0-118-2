@@ -19,7 +19,6 @@ Chers enfants, accueillez cet Amour. Priez, priez, priez pour activer cet Amour 
 
 Que Dieu vous bénisse. Que Dieu vous bénisse. Puisse le Père continuer à déverser Ses bénédictions sur vous. Je suis votre frère, Jean-Baptiste, et je vous accueillerai lorsque vous entrerez dans le Royaume Céleste.
 
-
 ### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
 
 ### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

@@ -61,6 +61,7 @@ Moïse | [Le don de la Volonté de Dieu, insufflé dans vos âmes, vous guidera 
 Marie | [Les souvenirs de vos cercles de prière sont inscrits dans vos âmes](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-8-2-em-mary/) | 8 Juin 2026
 Joseph | [Ne vous limitez pas](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-11-1-em-joseph/) | 11 Juin 2026
 Jacques | [Votre premier objectif est de recevoir l’Amour Divin et de retourner auprès de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-12-2-em-james/) | 12 Juin 2026
+George Stokes et Ami Stellaire | [L’importance de la prière en cette période](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-14-3-em-george-stokes-stellar-friend/) | 14 Juin 2026 
 Daniel | [Nous travaillons ensemble](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-15-2-em-daniel/) | 15 Juin 2026
 Jean Hugues | [Éliminez ces montagnes en vous](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-18-1-em-john-hugues/) | 18 Juin 2026
 Daniel | [Dieu vous utilise au sein de ces cercles](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-22-2-em-daniel/) | 22 Juin 2026
@@ -71,7 +72,16 @@ Jacques (de la cinquième sphère) et Jean Hugues | [L’Amour Divin vous porter
 Jean-Baptiste | [Prenez conscience de qui vous êtes et de ce que vous êtes](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-9-1-em-john-the-baptist/) | 9 Juillet 2026
 Marc | [La vérité est nécessaire](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-16-1-em-mark/) | 16 Juillet 2026
 Barthélemy | [Barthélemy](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-19-2-em-bartholomew/) | 19 Juillet 2026
+Jésus | [Communion avec Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-23-2-em-jesus/) | 23 Juillet 2026
 Jeanne d’Arc | [Enseignez avec amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-9-2-em-joan-of-arc/) | 9 Août 2026
 St Pierre | [Que signifie « Nous sommes avec vous » ?](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-10-2-em-st-peter/) | 10 Août 2026
 George Stokes | [Les êtres très sensibles sont ouverts. Priez pour eux](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-13-1-em-george-stokes/) | 13 Août 2026
+Michael et Joseph | [Protection - Guidance selon la Volonté de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-17-2-em-michael-joseph/) | 17 Août 2026
 St Matthieu | [La douceur de la progression](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-20-1-em-st-mathhew/) | 20 Août 2026
+Jeanne d’Arc | [Les changements terrestres sont synonymes d’une amélioration des conditions sur Terre](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-24-2-em-joan-of-arc/) | 24 Août 2026
+George Stokes | [Vers un environnement plus sain pour les enfants de l’Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-29-2-em-george-stokes/) | 29 Août 2026
+Marie | [Vrais enfants de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-30-2-em-mary/) | 30 Août 2026
+Marc | [Prenez le temps, tout au long de votre journée, de vous tourner vers Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-31-4-em-mark/) | 31 Août 2026
+George Stokes | [La bénédiction de Jeanne](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-31-5-em-george-stokes/) | 31 Août 2026
+
+[Lien vers Messages Contemporains selon le Médium de Réception](/fr-contemporary-messages/6-2-fr-contemporary-messages-per-medium/)

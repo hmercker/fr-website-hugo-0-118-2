@@ -36,3 +36,7 @@ Je vous laisse, chers élèves, magnifiques lumières, au sein de ce grand creus
 Que Dieu vous bénisse, âmes bien-aimées, en vous comblant de sagesse, de grâce, d’amour et de paix. Que Dieu vous bénisse. Je suis votre enseignant, Augustin, et je reviens une fois de plus pour vous aider à voir, à ressentir et à percevoir — depuis ce lieu profond en vous que Dieu a instauré — tout ce qu’Il ​​met à votre disposition pour que vous puissiez réellement apprendre, grandir et évoluer selon les Lois de l’Amour.
 
 Que Dieu vous bénisse tous. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

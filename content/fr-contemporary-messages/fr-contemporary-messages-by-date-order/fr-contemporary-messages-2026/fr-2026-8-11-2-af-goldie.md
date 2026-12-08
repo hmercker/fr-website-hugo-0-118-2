@@ -19,4 +19,8 @@ Mes bien-aimés, mes merveilleux amis, c’est l’élévation qu’apporte la j
 
 Que vous soyez bénis, mes chers amis, dans la joie d'être en vie et de savoir à quel point Dieu vous aime. Nous célébrons tous ensemble. Nous reconnaissons tous cette joyeuse vérité : Dieu nous aime et Dieu nous a créés. Que Dieu vous bénisse, mes amis. Que Dieu vous bénisse dans tout ce qui relève de la lumière, de la joie et de l'amour. Nous sommes élevés ; ainsi, nous avançons joyeusement et allègrement vers la Salle de la Paix pour y recevoir encore plus de bénédictions, pour ressentir encore plus profondément le toucher de l'amour et de la joie.
 
-Que Dieu vous bénisse, mes amis. Je suis Goldie et je vous aime. Je vous aime tant. Vous m'apportez de la joie, mes merveilleux amis. Que Dieu vous bénisse. Que Dieu vous bénisse tous dans Son amour.
+Que Dieu vous bénisse, mes amis. Je suis Goldie et je vous aime. Je vous aime tant. Vous m'apportez de la joie, mes merveilleux amis. Que Dieu vous bénisse. Que Dieu vous bénisse tous dans Son Amour.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

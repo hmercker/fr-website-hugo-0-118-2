@@ -26,3 +26,7 @@ Voilà où nous en sommes, mes amis. Je m'exprime en tant qu'être qui a toujour
 Vous y parviendrez, mes amis. Vous y parviendrez. Vous bénéficiez de tout le soutien et de tout ce qui est nécessaire pour atteindre ce but, en dépit des inhibitions et des contraintes de ce monde. Je suis là pour vous aider, tout comme le sont beaucoup d'autres. Nous poursuivrons, jour après jour, ce grand cheminement vers la vérité, la lumière et l'amour. En effet, nous souhaitons que vos pas soient vastes, rapides, résolus et puissants. Persévérez dans vos efforts, mes amis. Persévérez dans vos prières. Persévérez dans votre introspection. Continuez à voir et à connaître la vérité, et vous atteindrez votre destination. Là, vous comprendrez qu'il ne s'agit que des premiers pas vers l'éternité, mais qu'ils sont les plus importants de tous.
 
 Que Dieu vous bénisse, mes amis ; Orion est avec vous et vous aime. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

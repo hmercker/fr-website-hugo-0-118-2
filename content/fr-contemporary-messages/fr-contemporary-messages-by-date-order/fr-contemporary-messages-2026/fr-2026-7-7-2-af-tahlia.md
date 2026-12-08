@@ -24,3 +24,7 @@ Lorsque j'étais sur Terre, nous utilisions des potions et diverses méthodes po
 N'est-ce pas là l'authenticité que vous recherchez, la Vérité qui vous soutiendra ? Elle ne se trouve pas dans les livres, à proprement parler. Elle est inscrite dans votre âme. Je vous exhorte à la rechercher, à faire confiance à votre âme, à demeurer en elle et à la laisser vous guider vers l'union avec Dieu. Lorsque vous adressez une prière — si c’est la prière juste —, vous créez une ouverture ; vous permettez à cette porte de s’ouvrir et vous vous autorisez à pénétrer dans la conscience de l’âme et dans la conscience de Dieu. Dans cet état, la communion qui s’établit dépasse tout ce que votre esprit peut imaginer. C’est la joie absolue, la liberté absolue et la vérité absolue.
 
 Voulez-vous m’y rejoindre, mes amis ? Je vous y aiderai. Je toucherai chacun d’entre vous pour vous aider à vous libérer de la chair, ne serait-ce qu’un instant, et à demeurer véritablement unis dans l’Esprit de Dieu et votre âme. Voulez-vous prendre votre envol et vous retrouver véritablement dans l’étreinte de Dieu ? Je suis Tahlia. Je suis là pour vous accompagner et je vous aime tous, chers amis. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

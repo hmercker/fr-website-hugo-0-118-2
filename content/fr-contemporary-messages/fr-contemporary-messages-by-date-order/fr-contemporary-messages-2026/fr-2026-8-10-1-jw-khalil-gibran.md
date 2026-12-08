@@ -23,3 +23,7 @@ Certaines des expériences que j'ai vécues au cours de mon cheminement ont éga
 Je ne m'étendrai pas davantage sur la progression de l'âme ou sur les attachements, mais j'espère avoir apporté quelque lumière à ceux qui ont besoin d'être guidés. Je reviendrai vers mon frère ici présent pour partager avec vous la poésie de l'âme ; si vous en ressentez le besoin, faites appel à moi. Je viendrai. Je suis votre frère et votre ami, dans le Christ. Je vis dans le royaume Céleste et je vous aime. Que Dieu vous bénisse tous. 
 
 Je suis votre frère, Khalil Gibran.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

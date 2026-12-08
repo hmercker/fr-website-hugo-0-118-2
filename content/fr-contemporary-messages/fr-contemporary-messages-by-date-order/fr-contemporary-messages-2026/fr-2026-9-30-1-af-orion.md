@@ -114,3 +114,7 @@ Ces secrets deviendront évidents, et votre âme aura la faculté de les compren
 Exprimez-vous dans toute la beauté et l’émerveillement qui constituent votre être ; la vie vous apportera alors de grandes récompenses, de nombreuses bénédictions ainsi que maintes occasions de servir, de grandir et d’être. Je prends congé, mes amis. Merci pour cette opportunité. J’espère vous avoir été utile. Je sais que la vérité naît de l’éveil des âmes et de leurs intuitions profondes ; toutefois, dans ce monde, elle commence souvent par des prémices qui, surgissant dans l’esprit, descendent jusqu’à la conscience de l’âme. Poursuivez votre cheminement ; quant à nous, nous continuons de vous accompagner avec amour.
 
 Que la bénédiction soit sur vous tous, mes amis, et que le grand Amour de Dieu continue à nourrir l’émerveillement que vous incarnez et à vous transformer en ces créatures merveilleuses que vous pouvez être dans l’Amour de Dieu. Merci et que Dieu vous bénisse. Orion vous aime.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

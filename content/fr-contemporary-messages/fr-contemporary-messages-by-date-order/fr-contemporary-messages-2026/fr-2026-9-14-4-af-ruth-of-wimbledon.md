@@ -24,3 +24,7 @@ Mes chers amis, nous avons conduit ces âmes précieuses vers vous afin de vous 
 Nous accomplirons l’œuvre nécessaire pour attirer les âmes, et une joie immense, une joie retentissante, naîtra de ce qui adviendra dans cette magnifique église. Car, grâce à sa beauté, à son ouverture, à son accueil chaleureux et à son désir de servir dans la lumière, une cloche retentira en ce lieu, attirant les âmes vers vous. Vous percevrez, ressentirez et exprimerez tout ce qui vous sera transmis, tout ce qui se déploiera au nom de la vérité, de la lumière et de l’amour. Écoutez les paroles de Dieu. C’est simple. C’est direct. Cela invite votre âme à répondre. Vous le devez, mes chers amis. Vous le devez.
 
 Que Dieu vous bénisse. Je suis Ruth, et je suis très heureuse de m’adresser à vous aujourd’hui. Je suis très heureuse que vous soyez à l’écoute. Je suis très heureuse d’être parmi vous — vous qui êtes de si belles âmes — au sein de cette église qui constitue une magnifique lumière ; telle est sa vocation, tel est son désir : être une lumière pour le monde. Et ainsi en sera-t-il. Que Dieu vous bénisse tous dans l’Amour de Dieu, dans la lumière de la vérité, et sur ce chemin qui est celui du service. Que Dieu vous bénisse tous.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

@@ -277,6 +277,7 @@ Seretta Kem | [À mesure que vos âmes s'éveillent, vous apprendrez à vous con
 Seretta Kem | [Permettez à tout ce que vous êtes de se manifester dans le monde](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-5-5-2-af-seretta-kem/) | 5 Mai 2026
 Seretta Kem | [La Loi de la Connexion et de la Communication et la Préparation aux Temps à Venir](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-7-2-af-seretta-kem/) | 7 Juin 2026 
 Seretta Kem | [Au-delà de la vie terrestre : la sollicitude de Dieu pour l'âme ayant effectué sa transition](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-12-1-mc-serreta-kem/) | 12 Juin 2026
+Seretta Kem | [Votre progression dans l’amour se reflète dans les créatures et les éléments du monde qui vous entoure](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-6-1-af-seretta-kem/) | 6 Novembre 2026
 
 
 

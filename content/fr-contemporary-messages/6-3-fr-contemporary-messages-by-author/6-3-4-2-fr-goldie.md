@@ -83,3 +83,4 @@ Goldie, Augustin et Jésus | [Le Pouvoir de l'Amour Persévérant : Éveiller l'
 Goldie | [L'attribut de la joie](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-5-17-3-af-goldie/) | 17 Mai 2026
 Goldie | [La joie d'être aimé par Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-11-2-af-goldie/) | 11 Août 2026
 Goldie | [Joie infinie, Amour infini](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-16-2-mc-goldie/) | 16 Août 2026 
+Goliath et Goldie | [La valeur d’une personne réside dans son âme, et non dans son corps ; Goliath décrit son parcours et Goldie vient confirmer ses propos](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-10-1-af-goliath-goldie/) | 10 Novembre 2026

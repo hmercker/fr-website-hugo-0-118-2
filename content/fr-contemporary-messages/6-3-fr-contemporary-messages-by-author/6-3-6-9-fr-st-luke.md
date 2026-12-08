@@ -87,5 +87,6 @@ Saint Luc | [L’Amour de Dieu éveillera en votre âme un désir et une récept
 St Luc | [La guérison](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-10-1-jw-st-luke/) | 10 Septembre 2026 
 Judas  & Luc | [Cercles de prière en présentiel (Amour Divin)](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-9-1-af-judas-luc/) | 9 Octobre 2026
 St Luc | [Paix](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-4-1-jw-st-luke/) | 4 Novembre 2026 
+St Luc | [Le temps de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-12-2-1-jw-st-luke/) | 2 Décembre 2026
 
 

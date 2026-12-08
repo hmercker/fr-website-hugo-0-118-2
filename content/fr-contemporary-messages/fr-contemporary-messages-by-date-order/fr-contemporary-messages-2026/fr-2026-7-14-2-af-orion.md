@@ -26,3 +26,7 @@ Mes amis, continuez à rechercher une croissance spirituelle, une élévation de
 C'est ce que nous souhaitons pour vous. Nous continuons à vous aider à progresser pas à pas vers cet objectif. À mesure que vous vous en rapprochez, j'espère que vous ressentirez de la joie dans l'attente, plutôt que de la peur ou de l'appréhension. Car il est important que vous embrassiez cela de tout votre cœur. Abandonnez vos réticences. En un sens, abandonnez votre mental, car ce tyran dominateur de la conscience a besoin d'être discipliné et remis à sa place, afin d'être en harmonie avec votre véritable moi. Nous vous aiderons également dans cette tâche, mes amis. Oh, tant de choses à faire, et si peu de temps pour les accomplir ; mais nous poursuivrons notre route, mes amis, dans ce voyage d'éveil de l'âme, de service et d'amour.
 
 Que Dieu vous bénisse, mes amis. Je suis Orion et mon amour vous accompagne. Nous sommes impatients de poursuivre ce voyage d'amour et de transformation. Que Dieu vous bénisse tous. Que Dieu vous bénisse tous.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

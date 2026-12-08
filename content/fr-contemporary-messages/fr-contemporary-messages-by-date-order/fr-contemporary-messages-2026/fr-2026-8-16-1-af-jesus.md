@@ -36,3 +36,7 @@ Gardez ceci à l'esprit, mes bien-aimés : cette certitude profonde que vos acte
 Nous nous rassemblons autour de vous. Nous, les anges du Royaume céleste, nous qui servons Dieu. Nous nous rassemblons autour de vous et nous nous élevons vers la Demeure de la Paix, afin que vous puissiez y trouver répit et lumière, recevoir une plus grande part de l'Amour du Père et y trouver la paix — cette paix qui dépasse toute compréhension. Poursuivons-nous notre chemin, mes frères et sœurs ? Allons-nous vers une lumière plus grande ? Je suis avec vous, votre frère et votre ami. Je suis Jésus et je vous ouvre la voie vers ce lieu de bénédictions.
 
 Que Dieu vous bénisse, mes bien-aimés. J'aime chacun d'entre vous. Je suis avec vous, tous les jours de votre vie. Je suis avec vous, bien-aimés instruments de Dieu. Que Dieu vous bénisse, chacun d'entre vous. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

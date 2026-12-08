@@ -20,3 +20,7 @@ Comme il a été dit, vous ne savez ni l'heure, ni le jour, ni le moment de votr
 Ainsi, comme le Maître a encouragé ses amis dans le jardin d'Éden : « Restez éveillés avec moi », restez éveillés les uns avec les autres, avec toute la bienveillance, tout l'humour, toute la grâce que Dieu vous a donnée. Car vous êtes si aimés et nous vous accueillons comme vous nous accueillez. Reposons-nous dans cette grâce. Je vous remercie et, avec tout mon amour, je me retire. Je suis votre sœur Céleste.
 
 Je suis Care. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

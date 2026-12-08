@@ -9,7 +9,7 @@ weight:
 ---
 ### Jeanne d'Arc
 
-Jeanne d'Arc est u  personnage illustre du 15ème siècle. Elle est née à Domrémy, un village de la vallée de la Meuse en 1412 et elle est décédée, brulée vive, à Rouen en 1431. Elle n’était pas une pauvre bergère mais la fille de paysans aisés. Bien qu’elle n’ait pas fréquenté l’école, elle reçut une éducation soignée au sein de sa famille et de sa paroisse.
+Jeanne d'Arc est un  personnage illustre du 15ème siècle. Elle est née à Domrémy, un village de la vallée de la Meuse en 1412 et elle est décédée, brulée vive, à Rouen en 1431. Elle n’était pas une pauvre bergère mais la fille de paysans aisés. Bien qu’elle n’ait pas fréquenté l’école, elle reçut une éducation soignée au sein de sa famille et de sa paroisse.
 
 Vers l’âge de 13 ans, Jeanne d’Arc affirme entendre des « voix » qu’elle identifie à des saints, comme sainte Catherine et sainte Marguerite, qui l’inviteraient à se montrer plus vertueuse et à se préparer à une mission particulière.
 
@@ -86,3 +86,4 @@ Jeanne d’Arc, Barbara Davies et Thomas | [L’amour attire – Vos prières on
 Jeanne d'Arc | [Les changements auxquels vous pouvez vous attendre](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-4-30-1-em-joan-of-arc/) | 30 Avril 2026 
 Jeanne d’Arc | [À travers vous, nous œuvrerons à instaurer davantage d’harmonie sur cette Terre](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-5-13-1-em-joan-of-arc/) | 13 Mai 2026
 Jeanne d’Arc | [Enseignez avec amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-9-2-em-joan-of-arc/) | 9 Août 2026
+Jeanne d’Arc | [Les changements terrestres sont synonymes d’une amélioration des conditions sur Terre](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-24-2-em-joan-of-arc/) | 24 Août 2026

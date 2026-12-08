@@ -19,7 +19,6 @@ De nombreuses lois entrent en jeu lorsque vous accomplissez la Volonté de Dieu.
 
 Cette ouverture est capitale. Et souvenez-vous : nous sommes avec vous à chaque pas que vous faites pour manifester la Volonté de Dieu. Vous ne serez jamais seuls, jamais. Prions maintenant et demandons à Dieu de vous permettre, à chacun d’entre vous, de devenir Ses canaux, Ses instruments, tout au long de cette prière ; qu’elle devienne ainsi une prière d’une immense puissance, capable de toucher les âmes sur Terre. Que Dieu vous bénisse. Que Dieu vous bénisse tous. Je suis Pierre, l’apôtre, aussi appelé le Roc. Que votre lumière brille avec éclat alors que nous nous élevons.
 
-
 ### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
 
 ### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

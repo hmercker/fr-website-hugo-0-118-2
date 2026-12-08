@@ -19,3 +19,7 @@ Cher Dieu, nous Te demandons d’ouvrir nos âmes. Nous sommes Tes enfants qui v
 Je vais prendre du recul, et avec tout mon amour et mes bénédictions, je continuerai d’être votre amie Céleste et éternelle.
 
 Je suis Care. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)
