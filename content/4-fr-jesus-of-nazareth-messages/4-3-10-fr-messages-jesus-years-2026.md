@@ -82,7 +82,12 @@ Jésus | [L’amour sans jugement](/fr-contemporary-messages/fr-contemporary-mes
 Jésus | [Perceptions et compréhensions découlent naturellement du développement de l’âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-30-1-af-jesus/) | 30 Octobre 2026
 Jésus | [Soyez des exemples vivants de la vérité que vous connaissez](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-1-1-af-jesus/) | 1 Novembre 2026 
 Jésus | [Le moment est venu d’être les canaux de l’amour et de la lumière de Dieu dans le monde](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-8-1-af-jesus/) | 8 Novembre 2026
+Jésus | [Jésus revient à la FUSC pour appeler les âmes à l’éveil](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-15-1-af-jesus/) | 15 Novembre 2026
+Jésus | [Je serai avec vous pendant toute la durée de votre temps ensemble](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-19-1-af-jesus/) | 19 Novembre 2026
+Jésus | [Que l’unité de vos désirs et de vos efforts s’élève vers le Ciel et attire ses bénédictions](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-20-2-af-jesus/) | 20 Novembre 2026
 Jésus | [Questions-réponses avec Jésus](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-21-1-af-jesus/) | 21 Novembre 2026
+Jésus | [Cette Vérité ne s’exprime pas par des mots, mais par votre exemple](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-21-2-af-jesus/) | 21 Novembre 2026
+Jésus et Isaïe | [Beaucoup se joindront à vous au cours de l’année à venir ; n’hésitez pas, alors que l’élan irrésistible de la Volonté de Dieu vous porte vers l’avant](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-12-4-1-af-jesus-isaiah/) | 4 Décembre 2026
 
 
 

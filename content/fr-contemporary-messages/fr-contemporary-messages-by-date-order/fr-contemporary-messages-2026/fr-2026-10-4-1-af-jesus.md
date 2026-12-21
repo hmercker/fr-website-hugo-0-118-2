@@ -18,3 +18,7 @@ Les anges vous entourent, mes bien-aimés. Nous sommes tous en harmonie. Nous so
 Ouvrez-vous grandement, mes bien-aimés ; dépassez les limites de votre mental pour rejoindre l’immensité de vos âmes. Demeurez dans cette lumière. Ensemble, nous sommes bénis. Ressentez la paix qui dépasse toute intelligence. Sachez ceci : tous les trésors du Ciel sont offerts dans la grâce de l’Amour de Dieu et la beauté de Son Toucher. Mes bien-aimés, nous sommes ensemble. Nous sommes unis dans l’unité de Son Amour et de Sa grâce.
 
 Je suis avec vous, mes bien-aimés. Je suis Jésus et mon amour pour vous est grand. Que Dieu vous bénisse, dans toute la bonté, toute la lumière et tout l’Amour qui viennent de Dieu. Que Dieu vous bénisse. Je suis Jésus et je vous aime.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

@@ -18,3 +18,7 @@ Si vous tenez absolument à définir cette démarche, vous pourriez, je suppose,
 Bien que je sois issu de ma propre tradition, je recherche moi aussi — tout comme beaucoup sur Terre — ce grand don qu’est l’amour de Dieu. Pour ma part, tout comme pour beaucoup d’autres ici, nous avons reçu — et continuons de recevoir — ce que nous avons demandé. J’espère que vous saurez tirer parti de ce conseil lorsque vous proposerez cette prière à ceux qui ne la connaissent pas, ou à ceux qui, sans partager nécessairement votre point de vue ou vos croyances, sont néanmoins ouverts au changement et à l’amour de Dieu, offert gratuitement.
 
 Je vous remercie et je me retire. Je suis votre frère dans l’Amour de Dieu, dans la conscience du Christ ; je suis une âme transformée, résidant dans les cieux célestes d’où, aujourd’hui, nous sommes nombreux à venir vers vous. Puissions-nous tous demeurer dans la lumière, l’amour et la glorieuse présence de notre Créateur. Je suis Yogananda.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

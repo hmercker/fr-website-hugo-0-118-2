@@ -23,6 +23,7 @@ Quatre disciples et un apôtre sont regroupés sous cette dénomination.
 
 **Auteur** | **Titre du message** | **Date du message**  
 ---|---|---
+Barnabé | [Si vous souhaitez servir le monde](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-6-16-1-jw-barnabas/) | 16 Juin 2025 
 Marthe | [La différenciation entre les sexes n’est pas pertinente dans les Cieux Célestes ](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2023/fr-2023-8-18-2-af-martha/) | 18 Août 2023
 Philippe | [Faire émerger les lois de l’amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/fr-2024-1-28-1-af-philippe/) | 28 Janvier 2024
 Thomas l’Apôtre | [L'âme touchée par Dieu est la vraie preuve](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2022/fr-2022-7-25-1-jw-thomas-the-apostle/) | 25 Juillet 2022
@@ -31,4 +32,4 @@ Thomas | [Accueillez en vous cet Amour venant de Dieu](/fr-contemporary-messages
 Timothée | [Se présente pour nous aider dans notre développement spirituel](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-3-23-3-em-timothy/) | 23 Mars 2025
 George Stokes et Timothée | [Un don de communication](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-3-2-1-em-george-stokes-and-timothy/) | 2 Mars 2026
 Timothée | [Vous contribuez à la naissance d’un monde nouveau](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-4-8-1-em-timothy/) | 8 Avril 2026
-Barnabé | [Si vous souhaitez servir le monde](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-6-16-1-jw-barnabas/) | 16 Juin 2025 
+Timothée | [Nous marcherons à vos côtés](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-1-4-em-timothy/) | 1 Septembre 2026

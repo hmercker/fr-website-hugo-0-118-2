@@ -28,3 +28,7 @@ Je m’adresse donc à la communauté de l’Amour Divin, dans son ensemble et a
 Je me réjouis que mon frère ait bien accueilli ce message. J’appelle de grandes bénédictions sur les débuts modestes de ce cercle ; puisse ce qui y est reçu rayonner bien au-delà de ces murs, dans le monde entier, et puisse ce cercle rassembler un grand nombre de personnes. Avec tout mon amour et mes bénédictions, je vous remercie.
 
 Je suis Daniel Samuels. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

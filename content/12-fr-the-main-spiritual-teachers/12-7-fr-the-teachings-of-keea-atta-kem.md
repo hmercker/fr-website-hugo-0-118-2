@@ -167,3 +167,5 @@ Keea Atta Kem | [Dieu saisit chaque occasion pour bénir les autres](/fr-contemp
 Keea Atta Kem | [L’espoir des anges pour nous, depuis la retraite de Bassingham](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-4-2-mc-keea-atta-kem/) | 4 Septembre 2026
 Keea Atta Kem | [Connaissez l’instrument de votre âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-2-2-mc-keea-atta-kem/) | 2 Octobre 2026
 Keaa Atta Kem | [Le sentiment d’amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-1-2-mc-keea-atta-kem/) | 1 Novembre 2026 
+Keea Atta Kem | [Dieu et les anges vous soutiennent alors que votre âme s’éveille à la joie éternelle](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-13-1-af-keea-atta-kem/) | 13 Novembre 2026
+Keaa Atta Kem | [Exprimez-vous de manière créative et authentique](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-12-8-1-af-keea-atta-kem/) | 8 Décembre 2026 

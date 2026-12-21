@@ -25,3 +25,7 @@ Je suis Yogananda. Que Dieu vous bénisse.
 <small>
 
 1. <large id="f1">En référence à un message reçu le 14 Octobre 2019, de la part de [Yogananda](fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2019/fr-2019-10-14-1-jw-yogananda/»).[↩](#a1)
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

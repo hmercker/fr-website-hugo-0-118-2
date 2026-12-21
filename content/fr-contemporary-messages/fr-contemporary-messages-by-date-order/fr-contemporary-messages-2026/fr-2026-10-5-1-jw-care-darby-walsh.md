@@ -23,3 +23,7 @@ Plus vous priez, plus vous ressentez le magnétisme, la lumière et la puissance
 Alors, mes chers amis, soyez libres, soyez joyeux et soyez amour. Que demander de mieux ? Je vous serre dans mes bras et j'adresse également une chaleureuse étreinte à mon petit-fils ainsi qu'à toutes les personnes présentes, car je vous aime.
 
 Je suis votre sœur en Christ. Je suis Care.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

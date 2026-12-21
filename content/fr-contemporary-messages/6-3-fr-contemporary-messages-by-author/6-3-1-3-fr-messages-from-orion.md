@@ -251,14 +251,19 @@ Orion | [Des choses merveilleuses se produiront une fois que vous serez en parfa
 Orion | [Vous bénéficiez d’un soutien immense](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-18-2-af-orion/) | 18 Août 2026
 Orion | [Enseignement sur les trois esprits : matériel, spirituel et celui de l'âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-22-1-af-orion/) | 22 Août 2026 
 Orion | [Le processus de nettoyage de l’âme et la possibilité de purification sur Terre](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-29-1-af-orion/) | 29 Août 2026
+Orion | [Fluidité dans la progression](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-5-2-af-orion/) | 5 Septembre 2026
 Orion | [Questions-réponses avec Orion](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-30-1-af-orion/) | 30 Septembre 2026 
 Orion | [Lorsque les changements surviendront, vous pourrez compter sur l’interconnectivité offerte par la Trame de Lumière](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-3-1-af-orion/) | 3 Octobre 2026
 Orion | [À mesure que vous êtes moins distraits par le monde matériel, la fleur de votre âme s’épanouira](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-13-2-af-orion/) | 13 Octobre 2026
 Orion | [Soyez conscients de ce qui vous distrait](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-27-2-af-orion/) | 27 Octobre 2026
 Orion | [Vous bénéficiez d’un soutien immense alors que vous naviguez dans ce monde difficile et que vous y luttez](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-31-1-af-orion/) | 31 Octobre 2026 
 Orion | [Il est temps de rassembler l’humanité autour de vous et d’abandonner les peurs du mental](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-3-1-af-orion/) | 3 Novembre 2026
+Orion | [Retirez le masque que vous portez pour vous protéger du monde](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-7-1-af-orion/) | 7 Novembre 2026 
 Orion | [Les similitudes entre la vie sur Terre et la vie sur d’autres planètes, et comment le peuple d’Orion contribuera à la transformation](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-10-2-af-orion/) | 10 Novembre 2026
-
+Orion | [Acceptez la révolution intérieure qui s’opère par l’Amour de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-14-1-af-orion/) | 14 Novembre 2026
+Orion | [Une intégration de l’esprit et de l’âme est en marche](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-17-2-af-orion/) | 17 Novembre 2026
+Orion | [Le monde attend votre service](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-24-1-af-orion/) | 24 Novembre 2026
+Orion | [Votre alignement avec Dieu attire de l’aide et apportera la paix aux autres en ces temps de transition](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-12-11-1-af-orion/) | 11 Décembre 2026 
 
 
 

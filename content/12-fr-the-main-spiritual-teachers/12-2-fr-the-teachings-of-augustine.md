@@ -439,6 +439,7 @@ Augustin | [C’est une voie qui englobe tout ; il n’existe rien de plus élev
 Augustin | [Sonder les profondeurs de son être pour déterminer si nous sommes prêts pour ce qui arrive](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-29-1-af-augustine/) | 29 Septembre 2026 
 Augustin | [Vous devez abandonner votre besoin de contrôle et vous aligner sur la volonté de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-10-1-af-augustine/) | 10 Octobre 2026
 Augustin | [N’attendez pas pour activer votre rôle d’instrument ; la progression s’acquiert par le dévouement](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-24-1-af-augustine/) | 24 Octobre 2026 
+Augustin | [Dépassez les barrières de votre mental et osez franchir le pas](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-28-1-af-augustine/) | 28 Novembre 2026
 
 
 

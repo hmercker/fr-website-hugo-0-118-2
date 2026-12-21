@@ -24,3 +24,7 @@ En vérité, si les desseins de Dieu s’étaient accomplis, il n’y aurait auc
 Vous découvrirez que votre simple existence sert d’enseignement aux autres. Votre manière d’incarner l’amour deviendra un exemple pour autrui ; c’est ainsi que le changement pourra s’opérer dans le monde. Votre dévouement, votre engagement et votre amour apporteront guérison et transformation, mes amis. Poursuivez sur cette voie. Demeurez auprès du Grand Esprit, du Créateur céleste, et sachez que, par ce biais, Dieu se servira de vous pour guérir et apporter ce qui est nécessaire. Puisse Sa bénédiction continuer de vous toucher profondément, mes amis, et vous apporter la paix, la joie et la lumière qui nourriront votre être, qui nourriront votre âme.
 
 Je suis Nuage Blanc. Je viens pour vous encourager, mes amis. Car comment le monde pourrait-il guérir, sinon par des instruments dont Dieu peut se servir pour opérer cette guérison ? Que Dieu vous bénisse tous dans Son amour. Je suis avec vous dans vos efforts pour apporter la lumière au monde. Je continuerai à être avec vous. Que Dieu vous bénisse tous. Que Dieu vous bénisse tous.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

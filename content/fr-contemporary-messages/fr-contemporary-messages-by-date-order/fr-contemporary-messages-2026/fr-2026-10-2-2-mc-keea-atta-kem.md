@@ -26,3 +26,7 @@ Je suis Keea Atta Kem, et je me réjouis de ces tournants décisifs, tant sur Te
 
 1. <large id="f1"> En référence à l’état d’éveil qui a vu le jour pour la première fois à Harrow, en septembre 2026.[↩](#a1)
 
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)
+

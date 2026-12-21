@@ -26,3 +26,7 @@ Votre persévérance et votre constance sont essentielles, cruciales même, dans
 Car vous, dans votre innocence, dans votre manière d’être et dans vos prières, avez posé les fondations qui rendent possibles notre travail et nos efforts ; ainsi, nous poursuivons notre chemin ensemble. Vous, avec votre foi et votre désir ; nous, avec notre savoir et nos capacités, nous continuerons à collaborer pour tisser cette « Trame de Lumière » à travers le monde. Avec le temps, nous finirons par envelopper ce monde d’un don puissant — une magnifique aptitude à communiquer, à œuvrer ensemble en harmonie, à renverser la marée des ténèbres et à y faire entrer la lumière. Il reste encore beaucoup à accomplir, chers amis ; nous allons donc continuer, n’est-ce pas ?
 
 Magnifiques âmes de Dieu, chers frères et sœurs — les nôtres, comme ceux de tout l’univers — qui aspirez à la paix et à l’harmonie, qui connaissez le chemin de l’amour et sa puissance : nous continuerons, mes chers amis, jusqu’à ce que le travail soit achevé. Nous continuerons. Je suis Orion et je vous aime tant, âmes bien-aimées. Merci pour votre dévouement, votre service, vos intentions, votre amour. Bénédictions à tous. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

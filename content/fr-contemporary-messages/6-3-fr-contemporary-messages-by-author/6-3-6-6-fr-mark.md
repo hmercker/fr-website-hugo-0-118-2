@@ -41,4 +41,5 @@ Marc | [Recherchez l’Amour de Dieu](/fr-contemporary-messages/fr-contemporary-
 Marc | [Vos prières, unies, élèveront l’énergie de la planète](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-4-2-em-mark/) | 4 Juin 2026 
 Marc | [La vérité est nécessaire](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-16-1-em-mark/) | 16 Juillet 2026
 Marc | [Prenez le temps, tout au long de votre journée, de vous tourner vers Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-31-4-em-mark/) | 31 Août 2026
+Marc | [La simple vérité au-delà des dogmes](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-11-2-jw-mark/) | 11 Novembre 2026
 

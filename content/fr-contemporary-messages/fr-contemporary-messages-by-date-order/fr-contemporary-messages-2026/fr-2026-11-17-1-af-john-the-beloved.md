@@ -1,0 +1,28 @@
+---
+title: "Ne sous-estimez pas l’ampleur de votre rôle en tant qu’instruments"
+menu_title: ""
+description: "Ne sous-estimez pas l’ampleur de votre rôle en tant qu’instruments"
+date: 2026-12-21 06:00:00+00:00
+draft: False
+hidden: True
+weight:
+---
+### Ne sous-estimez pas l’ampleur de votre rôle en tant qu’instruments
+
+Jean le Bien Aimé - reçu par Albert Fike le 17 Novembre 2026, Cercle de Lumière en ligne, Sechelt, Colombie-Britannique, Canada.
+
+Que Dieu vous bénisse, mes chers amis. Je suis Jean le Bien-Aimé. Je viens prier avec vous. Je viens être auprès de mes frères et sœurs sur Terre qui continuent de porter la flamme, la Vérité de l’Amour du Père, dans le monde. Je viens vous témoigner ma reconnaissance, prier avec vous et travailler à vos côtés. Car l’œuvre est immense, n’est-ce pas ? Tant de personnes ont besoin de cette vérité. Tant d’êtres ignorent ce que leur âme désire réellement. Pourtant, vous portez cette flamme. Sa chaleur attire ceux qui souffrent du froid et de la morosité de la vie terrestre. Elle apporte réconfort et paix. Vous devenez les messagers du dessein et de l’intention de Dieu : faire connaître cette vérité à l’humanité.
+
+Dans votre vie quotidienne, chacun de vous — bien que souvent très différent de ceux qui vous entourent, de vos frères et sœurs — offre, par cette différence même, une voie supplémentaire que Dieu peut emprunter pour faire avancer cette vérité. Vous évoluez dans des cercles distincts : auprès de vos familles, de vos proches, de vos amis, au sein de vos communautés. Vous apportez ce flambeau, cette lumière, dans ces contextes, au cœur de votre communauté. Dieu utilise cette lumière pour apaiser et guérir, pour offrir paix et réconfort, pour apporter la vérité et la lumière à beaucoup — sans même que vous en ayez conscience, ce qui n’est d’ailleurs pas nécessaire, mes bien-aimés. Pourtant, il en est bien ainsi. Chacun de vous est mis à contribution de bien des manières. Chacun possède des dons dont il a à peine conscience. À mesure que vous grandissez dans l’Amour du Père, ces dons se développeront et rayonneront davantage. Vous deviendrez des instruments toujours plus efficaces, au service de Dieu et de l’humanité.
+
+Il y a beaucoup à faire, mes amis. Le monde a un immense besoin. Répartis aux quatre coins du globe, vous apportez la lumière dans une multitude d’endroits. Ne vous dissimulez pas ; avancez au contraire avec audace au sein des réalités terrestres, en sachant que Dieu se servira de vous et de vos dons pour apporter la lumière, dissiper les ténèbres et offrir du réconfort à beaucoup. Ne sous-estimez pas la puissance de votre rôle en tant qu’instruments — mes bien-aimés frères et sœurs — ni la force de vos prières pour le monde. Ces éléments sont cruciaux et d’une grande importance.
+
+Demandez chaque jour à Dieu de faire de vous Ses instruments ; soyez ouverts et réceptifs à la guidance et à l’influence qui vous mèneront vers des situations et des lieux où vous pourrez être utiles, où Ses bénédictions pourront transiter par vous pour venir en aide à autrui, voire à un grand nombre. Vous ne sauriez imaginer l’étendue des possibilités, mes bien-aimés. Pourtant, vous pouvez avancer dans la foi. Ayez foi en ce qui peut être accompli, dans les lieux où vous êtes appelés à vous rendre, et dans la manière dont vous pouvez exister au sein de ce monde. C’est là la puissance de l’Amour au cœur de vos âmes ; une puissance qui ne cesse de croître, de vous éveiller et de vous transformer. Cela ouvre la porte à une multitude de possibilités — autant de voies par lesquelles Dieu peut vous utiliser pour atteindre autrui.
+
+Considérez votre existence : la manière dont vous avez cheminé sur les sentiers de la vie, les nombreuses âmes que vous avez rencontrées jusqu’ici, et celles que vous rencontrerez encore à l’avenir. Tout cela pourrait bien faire partie d’un dessein, si vous consentez à suivre la Volonté de Dieu, à écouter Sa guidance, et à devenir véritablement un instrument, un canal d’amour dans ce monde. Lorsque mon frère bien-aimé et ami, Jésus, a quitté la Terre, nous nous sommes dispersés aux quatre coins du monde pour y mener nos ministères respectifs. Je vous invite à méditer sur cet exemple : voyez comment, grâce à une guidance divine, une vie peut être radicalement transformée. Des possibilités dépassant votre imagination peuvent s’ouvrir ; l’endroit où vous vous trouvez aujourd’hui ne sera peut-être pas celui où vous serez demain. Soyez à l’écoute du dessein et de la Volonté de Dieu. Priez pour entendre, pour comprendre, pour vous conformer à Sa volonté et pour devenir cet instrument, ce canal d’amour et de lumière dans le monde. Votre vie en sera transformée. Les possibilités s’ouvriront et s’épanouiront, telles des fleurs au printemps.
+
+Que vous soyez bénis, mes bien-aimés et magnifiques frères et sœurs. Puisse l’Amour de Dieu continuer à se déverser dans vos âmes en grande abondance. Car là réside la clé. Cela vous guérira, vous changera et vous transformera, et transformera ainsi votre vie. Mon amour vous accompagne. Je suis John. Je vous aime tendrement et je prie avec vous en cet instant. Entrons-nous ensemble dans la Salle de la Paix ? Je vous ouvrirai la voie et vous aiderai à trouver votre chemin. Que Dieu vous bénisse tous dans Son Amour.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

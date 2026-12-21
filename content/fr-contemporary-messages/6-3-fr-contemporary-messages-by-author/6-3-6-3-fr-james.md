@@ -62,3 +62,4 @@ Jacques | [Sachez qu'il y a beaucoup plus à venir avec vos prières, votre serv
 Jacques | [Découvrir le fonctionnement des lois spirituelles dans votre vie grâce à l'étude et à l'observation](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-3-1-2-mc-james/) | 1 Mars 2026
 Jacques (frère de Jésus) | [Priez pour exprimer vos dons](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-4-2-1-em-james-brother-of-jesus/) | 2 Avril 2026
 Jacques | [Votre premier objectif est de recevoir l’Amour Divin et de retourner auprès de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-12-2-em-james/) | 12 Juin 2026
+Jacques | [Marcher dans la Vérité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-15-2-em-james/) | 15 Octobre 2026

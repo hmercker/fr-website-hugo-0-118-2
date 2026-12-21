@@ -41,3 +41,5 @@ Jean le Baptiste | [Il y a désormais plus d'amour dans le monde](/fr-contempora
 Jean-Baptiste | [Soyez des instruments de paix par l’Amour divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-3-22-4-em-john-the-baptist/) | 22 Mars 2026
 Jean-Baptiste | [La véritable spiritualité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-2-1-em-john-the-baptist/) | 2 Juillet 2026
 Jean-Baptiste | [Prenez conscience de qui vous êtes et de ce que vous êtes](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-9-1-em-john-the-baptist/) | 9 Juillet 2026
+Jean Hughes et Jean-Baptiste | [La prochaine étape](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-24-1-em-john-hughes-john-the-baptist/) | 24 Septembre 2026 
+Jean Baptiste | [La relation avec Dieu est une voie à double sens](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-12-2-em-john-the-baptist/) | 12 Octobre 2026 

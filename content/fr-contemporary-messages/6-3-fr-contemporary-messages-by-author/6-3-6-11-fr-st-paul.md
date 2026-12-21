@@ -41,4 +41,5 @@ St Paul | [Dieu nous a donné à chacun un guide Céleste pour nous aider dans n
 St Paul | [La prière profonde crée un magnétisme qui attire chaque âme à Dieu ](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-9-28-1-jw-st-paul/) | 28 Septembre 2025
 Paul de Tarse | [Apprenez à connaître Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-3-19-2-em-paul-of-tarsus/) | 19 Mars 2026
 Paul de Tarse | [Vous faites partie des bénédictions qui contribuent à transformer cette Terre](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-4-9-1-em-paul-of-tarsus/) | 9 Avril 2026
+St Paul | [Dire la vérité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-13-4-em-st-paul/) | 13 Septembre 2026
 St Paul | [Foi, espérance et charité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-20-1-jw-st-paul/) | 20 Novembre 2026

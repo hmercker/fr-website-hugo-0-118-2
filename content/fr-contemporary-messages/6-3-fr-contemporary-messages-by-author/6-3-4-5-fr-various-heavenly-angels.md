@@ -82,6 +82,8 @@ Jean Hugues | [Prier ensemble est une source de joie](/fr-contemporary-messages/
 Jean Hugues | [Soyez à l’écoute de la vérité transmise par cet Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-5-7-2-em-john-hugues/) | 7 Mai 2026 
 Jean Hugues | [Éliminez ces montagnes en vous](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-18-1-em-john-hugues/) | 18 Juin 2026
 Jacques (de la cinquième sphère) et Jean Hugues | [L’Amour Divin vous portera à travers les épreuves](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-7-6-1-em-james-5th-spherian-john-hughe/) | 6 Juillet 2026
+Jean Hughes et Jean-Baptiste | [La prochaine étape](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-24-1-em-john-hughes-john-the-baptist/) | 24 Septembre 2026 
+Jean Hugues | [Atteindre l’objectif de la progression](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-8-2-em-john-hughes/) | 8 Octobre 2026 
 Laila | [Marchez chaque jour dans Sa lumière](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2017/fr-2017-5-19-3-af-laila/) | 19 Mai 2017
 La Joya | [Éléments utilisés dans la guérison](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2020/fr-2020-10-8-2-mc-la-joya/) | 8 Octobre 2020
 Joseph | [Guérison et santé en relation avec les demandes adressées à Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-1-23-5-em-joseph/) | 23 Janvier 2025

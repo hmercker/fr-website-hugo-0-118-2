@@ -25,6 +25,7 @@ Aaron | [Les anges ne peuvent pas faire leur travail sans l'aide d'instruments s
 Aaron | [Je serai avec vous pendant que vos dons s'ouvrent au service de Dieu ](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/fr-2024-10-15-1-af-aaron/) | 15 Octobre 2024
 Aaron | [Soyez clairs dans vos désirs](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2025/fr-2025-3-4-1-af-aaron/) | 4 Mars 2025
 Aaron | [La clé de la guérison de l'humanité réside dans l'Amour divin, et non dans les efforts humains](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-14-2-af-aaron/) | 14 Août 2026 
+Aaron | [Au service de la plus haute autorité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-6-2-em-aaron/) | 6 Septembre 2026
 Aaron | [Le pouvoir du libre arbitre et l’éveil de l’âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-9-2-af-aaron/) | 9 Octobre 2026
 Jésus, Fleur de Lotus et Aaron | [Bénédictions d’amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2024/fr-2024-12-15-1-af-jesus-aaron-and-lotus-blossom/) | 15 Décembre 2024
 Abraham   | [Abraham a toujours été proche de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2003/fr-2003-4-24-2-fab-abraham/) | 24 Avril 2003
@@ -81,6 +82,7 @@ Isaïe, Jésus, Moïse | [Le monde change](/fr-contemporary-messages/fr-contempo
 Isaïe | [Dieu vous offre une vie nouvelle dans Son Amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-1-13-2-af-isaïe/) | 13 Janvier 2026 
 Isaïe | [Assainir l’environnement sur le plan spirituel](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-2-23-2-em-isaiah/) | 23 Février 2026
 Isaïe | [Chacun doit trouver son chemin vers une relation avec Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-4-12-1-af-isaiah/) |12 Avril 2026
+Jésus et Isaïe | [Beaucoup se joindront à vous au cours de l’année à venir ; n’hésitez pas, alors que l’élan irrésistible de la Volonté de Dieu vous porte vers l’avant](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-12-4-1-af-jesus-isaiah/) | 4 Décembre 2026
 ||<p align="center"><span style="color:red">**Joseph (AT)**</span></p> | |
 Joseph (AT) | [Joseph de l’Ancien Testament](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-10-30-1-fab-joseph-ot/) | 30 Octobre 2002
 Joseph (AT) | [Le seul Vrai Dieu des Juifs](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2002/fr-2002-10-31-1-fab-joseph-ot/) | 31 Octobre 2002
@@ -121,6 +123,7 @@ Noé | [L'histoire du déluge](/fr-contemporary-messages/fr-contemporary-message
 Noé | [Stop à l'obscurité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2017/fr-2017-11-17-1-af-noah/) | 17 Novembre 2017
 Noé | [A propos du déluge](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2020/fr-2020-12-29-1-jw-noah/) | 29 Décembre 2020
 Noé & Care Darby Walsh | [L’acte de foi et la création de sanctuaires](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2023/fr-2023-10-23-1-jw-noah-care-darby-walsh/) | 23 Octobre 2023
+Rebecca | [Prendre des décisions en accord avec son âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-6-3-em-rebecca/) | 6 Septembre 2026
 Ruth | [Discernez vos fausses croyances](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-28-2-em-ruth/) | 28 Juin 2026
 Sarah | [La naissance d'Isaac](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2008/fr-2008-10-12-1-fab-sarah/) | 12 Octobre 2008
 Saul | [Sur l'élévation des vibrations](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-1969/fr-39-1969-12-3-anonymous-saul/) | 3 Décembre 1969

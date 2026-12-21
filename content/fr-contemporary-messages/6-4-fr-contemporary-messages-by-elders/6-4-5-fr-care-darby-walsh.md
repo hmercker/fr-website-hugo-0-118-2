@@ -113,5 +113,6 @@ Care Darby Walsh | [Conversations avec Dieu, Prière et Magnétisme Spirituel](/
 Care Darby Walsh | [Une prière de Care](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-24-1-jw-care-darby-walsh/) | 24 Août 2026
 Care Darby Walsh | [Permettre à votre âme, à votre vie, d'être transformées](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-5-1-jw-care-darby-walsh/) | 5 Octobre 2026 
 Care Darby Walsh | [Est-ce étonnant ?](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-9-1-jw-care-darby-walsh/) | 9 Novembre 2026 
+Care Darby Walsh | [La guidance et l’aboutissement parfait](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-12-7-1-jw-care-darby-walsh/) | 7 Décembre 2026 
 
 

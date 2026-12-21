@@ -30,3 +30,7 @@ Je vous laisse sur cette réflexion, mes chers amis : l’aspect le plus essenti
 Mes chers amis, ce moment est une occasion de recevoir le grand don de l’Amour de Dieu. Puissiez-vous saisir cet instant ; puissiez-vous l’expériementer — ainsi que la béatitude qui l’accompagne — se prolonger dans votre vécu temporel, afin que vous puissiez en savourer toute la plénitude et y demeurer pleinement présents. Que Dieu vous bénisse, mes chers amis. Puissiez-vous être lumière. Puissiez-vous, en ces instants, être véritablement auprès de Dieu ; puissent ces moments être empreints d’une profonde signification et demeurer des instants précieux.
 
 Que Dieu vous bénisse, âmes bien-aimées. Je suis Matthieu et je vous aime. Que Dieu vous bénisse. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

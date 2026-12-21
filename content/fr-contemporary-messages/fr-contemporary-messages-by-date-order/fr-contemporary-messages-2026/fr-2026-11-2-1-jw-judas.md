@@ -23,3 +23,7 @@ Il est une chose de réfléchir à la fin de la vie sur terre, mais il en est un
 
 Je suis Judas. Allez en paix.
 
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)
+

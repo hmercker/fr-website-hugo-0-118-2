@@ -191,5 +191,6 @@ Marie | [Marie se présente en tant que gardienne de l’Église spiritualiste d
 Keaa Atta Kem | [La Volonté de Dieu n’est pas un mystère, mais c’est quelque chose que vous devez sincèrement désirer connaître](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-28-3-mc-keaa-atta-kem/) | 28 Septembre 2026
 Keea Atta Kem | [Connaissez l’instrument de votre âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-2-2-mc-keea-atta-kem/) | 2 Octobre 2026
 Keaa Atta Kem | [Le sentiment d’amour](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-1-2-mc-keea-atta-kem/) | 1 Novembre 2026 
+Marie | [Main dans la main : Foi, humilité et Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-11-22-1-mc-mary/) | 22 Novembre 2026
 
 [Lien vers Messages Contemporains selon le Médium de Réception](/fr-contemporary-messages/6-2-fr-contemporary-messages-per-medium/)

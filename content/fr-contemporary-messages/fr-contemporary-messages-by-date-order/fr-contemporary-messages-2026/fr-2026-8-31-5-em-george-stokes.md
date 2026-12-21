@@ -20,7 +20,7 @@ Elle est une bénédiction du ciel. Elle est un instrument du Père. Gardez-la t
 Je suis George. J’honore son œuvre et je la bénis avec mon amour. Que Dieu vous bénisse tous.
 <small>
 
-1. <large id="f1"> Il s'agit de Jeanne Fike, épouse du médium Albert Fike. Elle est actuellement confrontée à de sérieux problèmes de santé
+1. <large id="f1"> Il s'agit de Jeanne Fike, épouse du médium Albert Fike. Elle est actuellement confrontée à de sérieux problèmes de santé.[↩](#a1)
 
 ### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
 

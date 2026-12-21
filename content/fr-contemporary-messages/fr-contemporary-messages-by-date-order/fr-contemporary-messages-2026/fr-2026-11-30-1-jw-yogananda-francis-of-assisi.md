@@ -1,5 +1,5 @@
 ---
-title: "Dieu est proche de votre prochaine respiration"
+title: "Dieu est plus proche que votre prochaine respiration"
 menu_title: ""
 description: "Dieu est plus proche que votre prochaine respiration"
 date: 2026-12-07 06:00:00+00:00

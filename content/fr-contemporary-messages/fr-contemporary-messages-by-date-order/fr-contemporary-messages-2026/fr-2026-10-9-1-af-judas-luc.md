@@ -24,3 +24,7 @@ Je reviens. **Je suis Luc.** Comme je l’ai confié hier, dans le silence, à m
 En tant que médecin, je peux vous dire que, sur le plan spirituel, chaque âme est blessée et a besoin de guérison. Tout comme dans le domaine physique, il existe des méthodes, des remèdes et des pratiques permettant de ramener un corps à l’harmonie ; dans le domaine spirituel, c’est la prière qui joue ce rôle. À mesure que vous recevez le don immense de l’Amour du Père, les anges interviennent pour guérir, guider, instruire et vous soutenir — d’une manière qui dépasse souvent ce que votre esprit peut concevoir, mais qui devient tout à fait perceptible pour votre âme lorsque vous êtes en état de grâce. Puissiez-vous ouvrir les portes de votre âme, les portes de votre cœur, à tous, afin qu’ils puissent nous rejoindre dans l’unité, la liberté et la béatitude de l’amour de Dieu. Je vous aime.
 
 Je suis Luc. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

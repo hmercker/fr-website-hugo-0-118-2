@@ -14,3 +14,4 @@ Marty Ketterman était, en 1983, lors de sa transition vers le monde des esprits
 **Auteur** | **Titre du message** | **Date du message**  
 ---|---|---
 Marty Ketterman | [La joie de la progression](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-5-14-4-em-marty-ketterman/) | 14 Mai 2026 
+Marge & Marty Ketterman | [Confiance et joie sur ce chemin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-8-2-em-marge-marty-ketterman/) | 8 Septembre 2026

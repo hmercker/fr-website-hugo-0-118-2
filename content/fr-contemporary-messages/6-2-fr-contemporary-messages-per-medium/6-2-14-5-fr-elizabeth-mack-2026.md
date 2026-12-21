@@ -83,5 +83,28 @@ George Stokes | [Vers un environnement plus sain pour les enfants de l’Amour D
 Marie | [Vrais enfants de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-30-2-em-mary/) | 30 Août 2026
 Marc | [Prenez le temps, tout au long de votre journée, de vous tourner vers Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-31-4-em-mark/) | 31 Août 2026
 George Stokes | [La bénédiction de Jeanne](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-31-5-em-george-stokes/) | 31 Août 2026
+Jeanne d’Arc | [Priez PLUS !!!](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-1-3-em-joan-of-arc/) | 1 Septembre 2026
+Timothée | [Nous marcherons à vos côtés](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-1-4-em-timothy/) | 1 Septembre 2026
+Michael Collier | [De nombreuses âmes au Royaume-Uni sont prêtes à aller de l’avant](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-2-2-em-michael-collier/) | 2 Septembre 2026
+Moïse | [Prenez conscience de qui et de ce que vous êtes](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-2-3-em-moses/) | 2 Septembre 2026
+Michael Collier | [Soutien à la retraite au Royaume-Uni](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-3-1-em-michael-collier/) | 3 Septembre 2026
+George Stokes et Ami Stellaire | [Reconnaissance interplanétaire](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-3-2-em-george-stokes-stellar-friend/) | 3 Septembre 2026
+Barbara Davies | [La Terre future](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-4-4-em-barbara-davies/) | 4 Septembre 2026
+Orion | [Fluidité dans la progression](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-5-2-af-orion/) | 5 Septembre 2026
+Aaron | [Au service de la plus haute autorité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-6-2-em-aaron/) | 6 Septembre 2026
+Rebecca | [Prendre des décisions en accord avec son âme](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-6-3-em-rebecca/) | 6 Septembre 2026
+St Etienne | [Vous disposez des outils pour aider vos frères et sœurs](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-7-4-em-st-stephen/) | 7 Septembre 2026
+Marge & Marty Ketterman | [Confiance et joie sur ce chemin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-8-2-em-marge-marty-ketterman/) | 8 Septembre 2026
+Marie | [Que signifie « Être comme de petits enfants » ?](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-10-3-em-mary/) | 10 Septembre 2026
+Joseph | [Accès à l’Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-11-1-em-joseph/) | 11 Septembre 2026
+André | [Laissez votre amour rayonner](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-13-3-em-andrew/) | 13 Septembre 2026
+Paul | [Dire la vérité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-13-4-em-st-paul/) | 13 Septembre 2026
+Moïse | [Les cercles de lumière aident les esprits à avancer](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-14-5--moses/) | 14 Septembre 2026
+Jean Hughes et Jean-Baptiste | [La prochaine étape](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-24-1-em-john-hughes-john-the-baptist/) | 24 Septembre 2026 
+Timothée | [Un don porteur de sens, à partager](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-6-2-em-timothy/) | 6 Octobre 2026 
+Jean Hugues | [Atteindre l’objectif de la progression](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-8-2-em-john-hughes/) | 8 Octobre 2026 
+Jean Baptiste | [La relation avec Dieu est une voie à double sens](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-12-2-em-john-the-baptist/) | 12 Octobre 2026
+Jacques | [Marcher dans la Vérité](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-15-2-em-james/) | 15 Octobre 2026
+
 
 [Lien vers Messages Contemporains selon le Médium de Réception](/fr-contemporary-messages/6-2-fr-contemporary-messages-per-medium/)

@@ -57,4 +57,5 @@ Joseph | [Gratitude](/fr-contemporary-messages/fr-contemporary-messages-by-date-
 Joseph | [Notre famille qui s’agrandit](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-5-14-3-em-joseph/) | 14 Mai 2026
 Joseph | [Ne vous limitez pas](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-6-11-1-em-joseph/) | 11 Juin 2026
 Michael et Joseph | [Protection - Guidance selon la Volonté de Dieu](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-17-2-em-michael-joseph/) | 17 Août 2026
+Joseph | [Accès à l’Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-11-1-em-joseph/) | 11 Septembre 2026
 Joseph | [Les bénédictions sont abondantes et puissantes en cette période de changement](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-10-20-1-af-joseph/) | 20 Octobre 2026

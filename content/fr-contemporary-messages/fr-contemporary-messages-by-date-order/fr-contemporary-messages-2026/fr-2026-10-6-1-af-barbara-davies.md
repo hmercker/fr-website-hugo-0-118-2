@@ -22,3 +22,7 @@ Je ne dis pas que vous devez être comme moi, car je suis un être unique, tout 
 Tant de choses peuvent advenir. Bien des choses, imprévues et pourtant merveilleuses, peuvent survenir lorsque vous êtes un enfant de Dieu, véritablement plongé dans Son Amour et devenu un instrument de Sa Volonté. Tant de choses peuvent se produire, mes bien-aimés. Réfléchissez-y. Pensez à mon histoire. Pensez à votre propre histoire et à la façon dont, tant que vous êtes sur Terre, ce récit continue de se déployer, tandis que des dons continuent de se manifester et de s’exprimer.
 
 Que Dieu vous bénisse profondément de Son Amour. Puissiez-vous parvenir à comprendre réellement qui vous êtes et de quoi vous êtes capables. Dieu attend que vous ouvriez cette porte pour laisser Sa Volonté s’écouler à travers vous. Que Dieu vous bénisse, mes amis. Je suis Barbara. Je vous aime. Je suis proche de beaucoup d’entre vous, et nous continuerons à accomplir ce travail ensemble. Il reste beaucoup à faire. Il y a beaucoup d’amour à offrir et beaucoup de lumière à répandre. Que Dieu vous bénisse tous. Barbara vous aime. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)

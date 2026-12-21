@@ -34,3 +34,4 @@ George Stokes et Ami Stellaire | [L’importance de la prière en cette période
 George Stokes | [Les êtres très sensibles sont ouverts. Priez pour eux](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-13-1-em-george-stokes/) | 13 Août 2026
 George Stokes | [Vers un environnement plus sain pour les enfants de l’Amour Divin](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-29-2-em-george-stokes/) | 29 Août 2026
 George Stokes | [La bénédiction de Jeanne](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-8-31-5-em-george-stokes/) | 31 Août 2026
+George Stokes et Ami Stellaire | [Reconnaissance interplanétaire](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/fr-2026-9-3-2-em-george-stokes-stellar-friend/) | 3 Septembre 2026

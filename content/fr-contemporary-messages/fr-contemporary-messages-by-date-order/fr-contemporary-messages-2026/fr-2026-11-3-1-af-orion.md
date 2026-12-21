@@ -32,3 +32,7 @@ Ces choses se présentent à vous maintenant. Elles peuvent sembler quelque peu 
 Voilà ce qui vous attend, mes amis : devenir cette magnifique lumière, la révéler, l’exprimer et vivre en son sein. Le moment est venu. Il est temps, mes chers amis, de vous montrer au monde — sans vous soucier des réactions d’autrui — et d’incarner pleinement cette lumière. Vous attirerez bien plus de personnes que vous n’en verrez vous rejeter ; vous en attirerez un grand nombre. Il est temps de rassembler l’humanité autour de vous, de dire la vérité avec cette chaleur et cette beauté propres à l’âme, d’accueillir vos frères et sœurs dans l’amour, et d’être, véritablement, une lumière qui contribuera à guérir le monde — une lumière qui s’inscrit dans l’expression divine pour la transformation de ce monde.
 
 Que Dieu vous bénisse, mes amis. Vous êtes, en vérité, des êtres de lumière, et je vous aime. Je vous aime profondément. Je suis Orion, votre compagnon sur ce chemin de transformation et d’éveil de l’âme. Que des bénédictions vous accompagnent, mes amis, aujourd’hui et pour toujours. Que Dieu vous bénisse.
+
+### [**Lien vers les messages des années 2026**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/fr-contemporary-messages-2026/)
+
+### [**Lien vers la liste des messages contemporains classées par année**](/fr-contemporary-messages/fr-contemporary-messages-by-date-order/)
